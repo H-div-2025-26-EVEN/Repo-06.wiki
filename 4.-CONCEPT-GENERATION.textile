@@ -1,8 +1,7 @@
-**4.1 ESTABLISHING FUNCTIONS **
+*4.1 ESTABLISHING FUNCTIONS*
 Table 1: List of all identified functions
 
-|SL NO.|FUNCTIONS|
-
+|*SL NO*.|*FUNCTIONS*|
 |1 | Sense nearby vehicle|
 |2|Measure distance between vehicles|
 |3|Detect driver lane change request|
@@ -15,6 +14,25 @@ Table 1: List of all identified functions
 |10|Generate warning signal|
 |11|Activate LED warning|
 |12|Indicate safe/unsafe condition|
-[[
+
+*4.2 FUNCTION TREE*
+
 <img width="1012" height="677" alt="image" src="https://github.com/user-attachments/assets/265b6580-36cc-49f3-bc2f-bfd3e29eb54b" />
-]]
+
+*4.3 MORPHOLOGICAL CHART*
+
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/cd63c815-f35e-4cae-b7ef-04851242b1b8" />
+
+*4.4 GENERATED CONCEPTS*
+DESIGN 1: 
+!url(alt)!
+
+DESIGN 2:
+!url(alt)!
+
+DESIGN 2:
+
+
+DESIGN 2:
+
+
