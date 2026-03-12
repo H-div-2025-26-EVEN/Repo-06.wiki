@@ -1,0 +1,17 @@
+*PUGH CHART*
+Write PUGH chart for the 4 alternative designs shown in figures
+|Design Objectives |Weights |Design 1 |Design 2 |Design 3 |Design 4 |Design 5 |
+|Safety |||||||
+|Ease of use|||||||
+|Portability |||||||
+|Use of Standard parts|||||||
+|Cost|||||||
+|Score (+) |||||||
+|Score (-) |||||||
+|Total|||||||
+
+*5.1 Justification for score given*
+
+
+
+*5.2 SELECTED DESIGN*
