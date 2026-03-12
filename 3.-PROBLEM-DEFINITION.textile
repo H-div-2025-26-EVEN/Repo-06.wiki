@@ -2,7 +2,7 @@
 
 **Need statement:**
 
-Road accidents often occur because drivers are not aware of nearby vehicles, traffic conditions, or emergency vehicles such as ambulances. There is a need for a system that allows vehicles to communicate with each other to improve road safety. Therefore, a Vehicle-to-Vehicle (V2V) communication system is required that can detect nearby vehicles within a certain range and share important information in real time to assist drivers and emergency vehicles.
+Design a low-cost Vehicle-to-Vehicle (V2V) communication system to improve driver awareness and road safety through communication between nearby vehicles. The system must communicate within a 20-30 meter range, detect vehicles within 0.2-4 meters, operate between 3.3-5 V, and generate alerts within 1 second. The system should perform vehicle detection, distance measurement, data processing, wireless communication, and driver alert generation to provide timely safety warnings..
 
 ---
 
