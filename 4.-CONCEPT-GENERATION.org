@@ -1,5 +1,5 @@
 4.1 ESTABLISHING FUNCTIONS 
-   
+
 Table 1: List of all identified functions
 
 |SL NO.|FUNCTIONS|
@@ -16,3 +16,6 @@ Table 1: List of all identified functions
 |10|Generate warning signal|
 |11|Activate LED warning|
 |12|Indicate safe/unsafe condition|
+[[
+<img width="1012" height="677" alt="image" src="https://github.com/user-attachments/assets/265b6580-36cc-49f3-bc2f-bfd3e29eb54b" />
+]]
