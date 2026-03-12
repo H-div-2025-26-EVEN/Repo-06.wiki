@@ -1,0 +1,95 @@
+# 1. Problem Definition
+
+Need statement:
+Road accidents often occur because drivers are not aware of nearby vehicles, traffic conditions, or emergency vehicles such as ambulances. There is a need for a system that allows vehicles to communicate with each other to improve road safety. Therefore, a Vehicle-to-Vehicle (V2V) communication system is required that can detect nearby vehicles within a certain range and share important information in real time to assist drivers and emergency vehicles.
+
+1.1 Question and answer
+
+Table 1: Questions and answers
+
+Sl.No | Questions | Answer | Objective/Function/Constraint
+1 | Should the system be automatic or manual? | The system should work automatically | Objective
+2 | Should the system communicate with nearby vehicles? | Yes, it should communicate with nearby vehicles | Objective
+3 | What should be the maximum communication range? | Around 50 meters | Constraint
+4 | Should the system integrate with the vehicle display? | Yes, it should display alerts to the driver | Objective
+5 | How fast should the communication be? | It should transmit data in real time | Constraint
+6 | Should the system detect emergency vehicles? | Yes, it should detect ambulances and emergency vehicles | Function
+7 | Should the system be user friendly? | Yes | Objective
+8 | What other features are expected? | It should detect traffic conditions and send alerts to nearby vehicles | Function
+9 | What should be the cost of the system? | Try to keep it within Rs 5000 | Constraint
+
+
+1.2 Basic Survey and requirements
+
+Table 2: Observation from a literature survey
+
+Sl.No | Observation from Surveys | Requirements
+1 | Communication range between vehicles | System should detect vehicles within 50 meters
+2 | Real-time safety alerts | System should provide instant warning messages
+3 | Traffic monitoring systems | System should detect nearby traffic conditions
+4 | Emergency vehicle priority | System should alert vehicles when an ambulance is nearby
+5 | Cost of implementation | System should be built with a low-cost design
+
+
+1.3 Identifying Client's Objectives
+
+Step 1: Prepare a list of design objectives
+
+Table 3: Objectives identified
+
+Sl.No | Objectives
+01 | System should automatically communicate with nearby vehicles
+02 | System should improve road safety
+03 | System should detect emergency vehicles
+04 | System should be user-friendly
+
+
+Problem definition version 1.1 :-
+
+Design a Vehicle-to-Vehicle (V2V) communication system that allows vehicles to automatically communicate with nearby vehicles to improve road safety. The system should detect nearby vehicles and emergency vehicles and provide alerts to the driver through the vehicle display.
+
+
+1.4 Identify constraints
+
+Step 1: Prepare a list of design constraints
+
+Table 4: Identified Constraints
+
+Sl.No | Constraints
+01 | System should detect vehicles within 50 meters
+02 | The device should be compact and easy to install
+03 | Communication delay should be minimal
+04 | The system should work in different traffic conditions
+05 | The system should assist emergency vehicles like ambulances
+06 | The system should operate continuously for long durations
+07 | The system should be reliable and durable
+08 | Electronic components used must be safe and efficient
+09 | Cost of the system should be within Rs 5000
+
+
+Problem definition version 1.2 :-
+
+Design a Vehicle-to-Vehicle (V2V) communication system that automatically communicates with nearby vehicles within a 50-meter range to improve road safety. The system should detect traffic conditions and emergency vehicles such as ambulances and display alerts to drivers. The system should be compact, reliable, operate continuously for long durations, and the cost of implementation should not exceed Rs 5000.
+
+
+1.5 Establish Functions
+
+Step 1: Prepare a list of design functions
+
+Table 5: Identified Functions
+
+Sl.No | Functions
+01 | Detect nearby vehicles
+02 | Transmit information between vehicles
+03 | Alert drivers about nearby vehicles and hazards
+04 | Detect emergency vehicles such as ambulances
+05 | Display safety alerts on the vehicle display
+06 | Assist in clearing the path for emergency vehicles
+
+
+Problem definition version 1.3 :-
+
+Design a low-cost Vehicle-to-Vehicle (V2V) communication system that allows vehicles to communicate automatically with nearby vehicles within a 50-meter range to improve road safety. The system should detect traffic conditions, provide safety alerts to drivers through the vehicle display, and assist emergency vehicles by notifying surrounding vehicles. The system should be compact, reliable, operate continuously for long durations, and the total implementation cost should not exceed Rs 5000.
+										
+										
+										
