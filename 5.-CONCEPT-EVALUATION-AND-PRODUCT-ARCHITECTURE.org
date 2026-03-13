@@ -23,7 +23,7 @@ Write PUGH chart for the 5 alternative designs shown in figures
 ||Portability|0|Similar hardware complexity as Design 1, so portability is comparable.|
 ||Use of standard|0|Cellular modules are standard but require additional configuration|
 ||Cost|0|Cellular communication modules add cost but remain moderate|
-|||||
+|3||||
 |||||
 |||||
 |||||
