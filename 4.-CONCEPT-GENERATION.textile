@@ -16,12 +16,19 @@ Table 1: List of all identified functions
 |12|Indicate safe/unsafe condition|
 
 *4.2 FUNCTION TREE*
+<img width="470" height="730" alt="image" src="https://github.com/user-attachments/assets/697dc13b-7023-43f2-aabc-510316d88620" />
 
+Function Clustering
+<img width="535" height="735" alt="image" src="https://github.com/user-attachments/assets/4c4da257-740d-4a31-ac3e-796cc83c4e8d" />
 
+Subsystem Identified
+1)Detection
+2)Communication
+3)Alerting
 
 *4.3 MORPHOLOGICAL CHART*
 
-<img width="980" height="653" alt="image" src="https://github.com/user-attachments/assets/cd63c815-f35e-4cae-b7ef-04851242b1b8" />
+<img width="810" height="453" alt="image" src="https://github.com/user-attachments/assets/cd63c815-f35e-4cae-b7ef-04851242b1b8" />
 
 *4.4 GENERATED CONCEPTS*
 
