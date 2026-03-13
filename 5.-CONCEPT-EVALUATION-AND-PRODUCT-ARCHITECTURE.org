@@ -12,5 +12,9 @@ Write PUGH chart for the 5 alternative designs shown in figures
 
 *5.1 Justification for score given*
 
-
-
+|Design No.|Objective|Score Allocated|Justification for the score|
+|1|Safety|0|Uses camera detection and voice alert similar to the baseline concept, so safety performance is comparable.|
+||Ease of use|0|Voice alerts provide clear warnings but system complexity remains moderate|
+||Portability|0|Raspberry Pi and camera system give average portability|
+||Use of standard|0|Uses commonly available components like Raspberry Pi and Bluetooth.|
+||Cost|-|Raspberry Pi and camera modules increase system cost|
