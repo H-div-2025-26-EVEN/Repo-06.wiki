@@ -27,15 +27,24 @@ Table 1: List of all identified functions
 
 DESIGN 1: 
 !url(alt)!
+<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/27b8e173-e8d1-4889-a5f1-076a947c1aa3" />
+
 
 DESIGN 2:
 !url(alt)!
+<img width="1280" height="1043" alt="image" src="https://github.com/user-attachments/assets/4b44d7fd-032b-4327-a741-d6728c3fced4" />
+
 
 DESIGN 3:
 !url(alt)!
+<img width="1006" height="754" alt="image" src="https://github.com/user-attachments/assets/1f304af1-f886-4cc7-99b4-d84238c5a458" />
+
 
 DESIGN 4:
 !url(alt)!
+<img width="1280" height="1061" alt="image" src="https://github.com/user-attachments/assets/e3490a84-1e00-41d3-9d09-cc2a0e24c538" />
+
 
 DESIGN 5:
 !url(alt)!
+<img width="1280" height="988" alt="image" src="https://github.com/user-attachments/assets/a66f5585-b45c-4266-b435-a061616b56cf" />
