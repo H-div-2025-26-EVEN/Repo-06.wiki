@@ -27,8 +27,7 @@ Design a low-cost Vehicle-to-Vehicle (V2V) communication system to improve drive
 
 ### Table 2: Observation from a literature survey
 
-| Sl.No | Observation from Surveys | Requirements |
-|------|---------------------------|-------------|
+| *Sl.No* | *Observation from Surveys* | *Requirements* |
 | 1 | Communication range between vehicles | System should detect vehicles within 50 meters |
 | 2 | Real-time safety alerts | System should provide instant warning messages |
 | 3 | Traffic monitoring systems | System should detect nearby traffic conditions |
@@ -43,8 +42,7 @@ Step 1: Prepare a list of design objectives
 
 ### Table 3: Objectives identified
 
-| Sl.No | Objectives |
-|------|-------------|
+| *Sl.No* | *Objectives* |
 | 01 | System should automatically communicate with nearby vehicles |
 | 02 | System should improve road safety |
 | 03 | System should detect emergency vehicles |
@@ -64,8 +62,7 @@ Step 1: Prepare a list of design constraints
 
 ### Table 4: Identified Constraints
 
-| Sl.No | Constraints |
-|------|-------------|
+| *Sl.No* | *Constraints* |
 | 01 | System should detect vehicles within 50 meters |
 | 02 | The device should be compact and easy to install |
 | 03 | Communication delay should be minimal |
@@ -90,8 +87,7 @@ Step 1: Prepare a list of design functions
 
 ### Table 5: Identified Functions
 
-| Sl.No | Functions |
-|------|------------|
+| *Sl.No* | *Functions* |
 | 01 | Detect nearby vehicles |
 | 02 | Transmit information between vehicles |
 | 03 | Alert drivers about nearby vehicles and hazards |
