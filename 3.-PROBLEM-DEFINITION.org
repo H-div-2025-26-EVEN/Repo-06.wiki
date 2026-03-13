@@ -1,6 +1,6 @@
 ** 1. Problem Definition
 
-**Need statement:**
+*Need statement: *
 
 Design a low-cost Vehicle-to-Vehicle (V2V) communication system to improve driver awareness and road safety through communication between nearby vehicles. The system must communicate within a 20-30 meter range, detect vehicles within 0.2-4 meters, operate between 3.3-5 V, and generate alerts within 1 second. The system should perform vehicle detection, distance measurement, data processing, wireless communication, and driver alert generation to provide timely safety warnings.
 
