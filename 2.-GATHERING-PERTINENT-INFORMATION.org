@@ -1,134 +1,134 @@
 * Pertinent Information Gathering Document
 
-* Gathering Pertinent Information
+** Gathering Pertinent Information
 
 Before proceeding further in the design process, it is important to collect all relevant information related to the problem. Many beginner designers skip this step and directly start generating solutions. However, collecting information helps in understanding the problem clearly and identifying the technologies already available. It may also reveal mistakes or limitations of existing systems.
 
-For the *Vehicle-to-Vehicle (V2V) Communication System*, information was gathered from multiple sources such as technical websites, journals, DIY engineering platforms, online forums, and video demonstrations.
+For the *Vehicle-to-Vehicle (V2V) Communication System*, information was gathered from multiple sources such as technical websites, journals, DIY engineering platforms, online forums and video demonstrations.
 
 ---
 
-* 1. Information Sources Searched
+** Information Sources Searched
 
-The following sources were used to collect relevant information about the project:
+The following sources were used to collect information related to the project:
 
-* Internet articles related to intelligent transportation systems
+* Internet research articles related to intelligent transportation systems
 * YouTube tutorials explaining V2V communication
 * Engineering forums such as Arduino and Adafruit communities
-* DIY engineering websites like Instructables and EngineersGarage
+* DIY project websites such as Instructables and EngineersGarage
 * Online electronics component documentation
-* Research articles and journals
+* Research papers related to wireless communication systems
 
 These sources helped in understanding communication technologies, sensors, microcontrollers and real-time vehicle safety systems.
 
 ---
 
-* 2. Existing Solutions to the Problem
+** Existing Solutions to the Problem
 
-Several technologies exist to improve vehicle safety through communication.
+Several technologies already exist that enable communication between vehicles to improve road safety.
 
 1. Dedicated Short Range Communication (DSRC)
 2. Cellular Vehicle-to-Everything (C-V2X)
-3. RF communication based vehicle alert systems
-4. Bluetooth or WiFi based vehicle detection systems
+3. RF based communication systems
+4. Bluetooth / WiFi based vehicle alert systems
 
-These systems allow vehicles to exchange data such as location, speed, and emergency alerts.
+These technologies allow vehicles to exchange information such as position, speed and emergency alerts to reduce accidents.
 
 ---
 
-* 3. DIY Projects Referenced
+** DIY Projects Referenced
 
-The following DIY portals were referred:
+The following engineering and DIY platforms were referred to while gathering information.
 
 * instructables.com
 * engineersgarage.com
 * forum.arduino.cc
 * forums.adafruit.com
-* YouTube tutorials on Arduino communication
+* YouTube tutorials on wireless communication projects
 
-More than *15 webpages* were reviewed for understanding practical V2V implementations.
+More than *15 webpages and tutorials* were reviewed to understand the implementation of wireless communication between devices.
 
 ---
 
-* 4. Components and Sub-components Required
+** Components and Sub-components Required
 
-The following components were identified for the V2V communication system:
+Based on the information gathered, the following components are required for the V2V communication system:
 
 * Microcontroller (Arduino / ESP32)
 * RF communication module
-* GPS module
-* Ultrasonic sensor
-* LCD display
-* Buzzer or LED indicator
+* GPS module for location tracking
+* Ultrasonic sensor for nearby vehicle detection
+* LCD display for alert messages
+* Buzzer or LED indicator for warning signals
 * Power supply module
-* Vehicle dashboard display interface
+* Interface for vehicle dashboard display
 
-These components enable sensing, communication, processing and driver alert systems.
+Each component helps in sensing, communication, data processing and alert generation.
 
 ---
 
-* Table 1: Information Collected by Various Sources
+** Table 1: Information Collected by Various Sources
 
 | Sl.No | Components or Parts Used | Mechanism / Working Principle Identified | Electronics | Mechanical | Links |
 |-------+--------------------------+-------------------------------------------+-------------+------------+------|
 | 1 | Arduino Microcontroller | Processes sensor data and controls communication modules | Yes | No | https://www.arduino.cc |
-| 2 | RF Communication Module | Wireless transmission between vehicles | Yes | No | https://www.engineersgarage.com |
-| 3 | GPS Module | Determines vehicle position using satellite signals | Yes | No | https://www.electronicwings.com |
-| 4 | Ultrasonic Sensor | Detects nearby vehicles using ultrasonic waves | Yes | No | https://www.instructables.com |
-| 5 | LCD Display | Displays alert messages to driver | Yes | No | https://www.arduino.cc |
-| 6 | Buzzer / LED | Provides warning alerts to driver | Yes | No | https://www.engineersgarage.com |
+| 2 | RF Communication Module | Enables wireless communication between vehicles | Yes | No | https://www.engineersgarage.com |
+| 3 | GPS Module | Determines vehicle location using satellite signals | Yes | No | https://www.electronicwings.com |
+| 4 | Ultrasonic Sensor | Detects nearby vehicles or obstacles using ultrasonic waves | Yes | No | https://www.instructables.com |
+| 5 | LCD Display | Displays warning messages and system status | Yes | No | https://www.arduino.cc |
+| 6 | Buzzer / LED Indicator | Generates alert signal to notify the driver | Yes | No | https://www.engineersgarage.com |
 
 ---
 
-* 6. Direct Solutions Available for the Need Statement
+** Direct Solutions Available for the Need Statement
 
-**Solution 1: DSRC Based Communication**
+Several direct solutions exist to improve vehicle safety through communication technologies.
 
-Vehicles communicate using dedicated short-range communication to exchange safety messages.
+Solution 1 – DSRC Based Communication
+Vehicles exchange real-time safety messages using dedicated short-range communication.
 
-**Solution 2: Cellular V2X Communication**
+Solution 2 – Cellular V2X Communication
+Vehicles communicate using cellular networks such as 4G or 5G.
 
-Vehicles communicate using cellular networks like 4G or 5G.
+Solution 3 – RF Module Based Communication System
+Low-cost RF modules transmit signals between nearby vehicles to warn drivers.
 
-**Solution 3: RF Module Based System**
-
-Low-cost RF modules enable communication between nearby vehicles.
-
-**Solution 4: Sensor Based Collision Detection**
-
-Sensors detect nearby vehicles and alert the driver.
+Solution 4 – Sensor Based Collision Avoidance
+Sensors detect nearby vehicles or obstacles and alert the driver.
 
 ---
 
-* 7. Observations from Local Market
+** Observations from Local Market and Surroundings
 
 | Sl.No | Observation | Description |
 |-------+-------------+-------------|
-| 1 | Car parking sensors | Ultrasonic sensors detect obstacles |
-| 2 | GPS navigation systems | Provide real-time location information |
-| 3 | Smart dashboards | Display alerts and driving information |
-| 4 | Wireless modules | Used in IoT and communication devices |
-| 5 | Emergency vehicle alerts | Warn nearby vehicles of ambulances |
+| 1 | Car parking sensors | Vehicles use ultrasonic sensors to detect nearby obstacles |
+| 2 | GPS navigation systems | Used for real-time location tracking and navigation |
+| 3 | Smart vehicle dashboards | Display alerts and driving information |
+| 4 | Wireless communication modules | Used in IoT and wireless communication systems |
+| 5 | Emergency vehicle alert systems | Warn nearby drivers about approaching ambulances |
+
+These observations helped in identifying useful features for the V2V communication system.
 
 ---
 
-* 8. Cost Estimation for Existing Solutions
+** Cost Estimation for Existing Solutions
 
 | Component | Estimated Cost (INR) |
-|-----------+---------------------|
+|-----------+----------------------|
 | Arduino Microcontroller | 600 |
 | RF Communication Module | 400 |
 | GPS Module | 800 |
 | Ultrasonic Sensor | 150 |
 | LCD Display | 250 |
-| Buzzer / Indicator | 100 |
-| Power Supply & Miscellaneous | 700 |
+| Buzzer / LED Indicator | 100 |
+| Power Supply and Miscellaneous Components | 700 |
 
-*Estimated Total Cost:* 3000 – 3500 INR
+Estimated Total Cost : *3000 – 3500 INR*
 
 ---
 
-* References (IEEE Style)
+** References (IEEE Style)
 
 [1] Arduino Official Website. https://www.arduino.cc
 
@@ -143,3 +143,4 @@ Sensors detect nearby vehicles and alert the driver.
 [6] ElectronicWings GPS Module with Arduino. https://www.electronicwings.com
 
 [7] YouTube Tutorials on Vehicle Communication Systems
+
