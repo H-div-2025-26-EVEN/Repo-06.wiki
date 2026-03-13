@@ -2,143 +2,156 @@
 
 ** Gathering Pertinent Information
 
-Before proceeding further in the design process, it is important to collect all relevant information related to the problem. Many beginner designers skip this step and directly start generating solutions. However, collecting information helps in understanding the problem clearly and identifying the technologies already available. It may also reveal mistakes or limitations of existing systems.
+Before proceeding with the design process, it is essential to gather relevant information related to the problem statement. Many novice designers skip this step and directly start generating solutions. However, collecting technical information helps designers understand the problem clearly and identify existing technologies, limitations, and potential improvements.
 
-For the *Vehicle-to-Vehicle (V2V) Communication System*, information was gathered from multiple sources such as technical websites, journals, DIY engineering platforms, online forums and video demonstrations.
+For the *Vehicle-to-Vehicle (V2V) Communication System*, information was gathered from multiple engineering resources such as research articles, electronics tutorials, DIY project platforms, and engineering forums. The collected information helps in identifying appropriate components, working mechanisms, and design requirements.
 
+---
 
-** Information Sources Searched
+** 1. Information Sources Searched
 
-The following sources were used to collect information related to the project:
+The following sources were used to collect information relevant to the project.
 
-* Internet research articles related to intelligent transportation systems
-* YouTube tutorials explaining V2V communication
-* Engineering forums such as Arduino and Adafruit communities
-* DIY project websites such as Instructables and EngineersGarage
-* Online electronics component documentation
-* Research papers related to wireless communication systems
+* Internet technical tutorials on wireless communication systems
+* Arduino official documentation and project hub
+* Electronics engineering tutorials from ElectronicWings and EngineersGarage
+* DIY project platforms such as Instructables
+* Engineering forums including Arduino Forum and Adafruit Community
+* Video demonstrations explaining RF communication modules and sensors
 
-These sources helped in understanding communication technologies, sensors, microcontrollers and real-time vehicle safety systems.
+These sources helped in understanding microcontrollers, wireless communication technologies, sensors, and embedded systems used for vehicle safety.
 
+---
 
+** 2. Existing Solutions to the Problem
 
-** Existing Solutions to the Problem
+Several technologies are already used in modern transportation systems to enable communication between vehicles.
 
-Several technologies already exist that enable communication between vehicles to improve road safety.
+1. *Dedicated Short Range Communication (DSRC)*
+   DSRC is a wireless communication technology used in intelligent transportation systems for direct communication between vehicles and roadside infrastructure.
 
-1. Dedicated Short Range Communication (DSRC)
-2. Cellular Vehicle-to-Everything (C-V2X)
-3. RF based communication systems
-4. Bluetooth / WiFi based vehicle alert systems
+2. *Cellular Vehicle-to-Everything (C-V2X)*
+   C-V2X uses cellular networks such as 4G and 5G to enable communication between vehicles, infrastructure, pedestrians, and networks.
 
-These technologies allow vehicles to exchange information such as position, speed and emergency alerts to reduce accidents.
+3. *RF Communication Modules*
+   Low-cost RF modules such as nRF24L01 enable wireless data transmission between embedded devices and can be used for prototype V2V communication systems.
 
+4. *Sensor Based Collision Detection Systems*
+   Modern vehicles use sensors such as ultrasonic sensors and radar systems to detect nearby obstacles and prevent collisions.
 
+---
 
-** DIY Projects Referenced
+** 3. DIY Projects and Technical References
 
-The following engineering and DIY platforms were referred to while gathering information.
+Several engineering tutorials and DIY projects were studied to understand the implementation of wireless communication systems.
 
-* instructables.com
-* engineersgarage.com
-* forum.arduino.cc
-* forums.adafruit.com
-* YouTube tutorials on wireless communication projects
+* https://create.arduino.cc/projecthub
+* https://www.instructables.com/Arduino-Ultrasonic-Sensor-Tutorial/
+* https://www.engineersgarage.com/arduino-rf-communication-project/
+* https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino
+* https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino
+* https://forum.arduino.cc
+* https://forums.adafruit.com
 
-More than *15 webpages and tutorials* were reviewed to understand the implementation of wireless communication between devices.
+More than *15 engineering tutorials and webpages* were reviewed to understand the working of wireless communication modules and embedded systems.
 
+---
 
+** 4. Components and Sub-components Required
 
-** Components and Sub-components Required
+Based on the information gathered, the following components are required to implement the V2V communication system.
 
-Based on the information gathered, the following components are required for the V2V communication system:
-
-* Microcontroller (Arduino / ESP32)
-* RF communication module
-* GPS module for location tracking
-* Ultrasonic sensor for nearby vehicle detection
-* LCD display for alert messages
-* Buzzer or LED indicator for warning signals
+* Arduino Uno microcontroller for data processing
+* nRF24L01 RF communication module for wireless data transmission
+* GPS module NEO-6M for vehicle location tracking
+* Ultrasonic sensor HC-SR04 for detecting nearby vehicles
+* LCD display 16×2 for displaying alert messages
+* Buzzer module for driver warning alerts
 * Power supply module
-* Interface for vehicle dashboard display
+* Vehicle dashboard interface
 
-Each component helps in sensing, communication, data processing and alert generation.
+These components collectively enable sensing, communication, processing and alert generation.
 
-
+---
 
 ** Table 1: Information Collected by Various Sources
 
-| Sl.No | Components or Parts Used | Mechanism / Working Principle Identified | Electronics | Mechanical | Links |
-|-------+--------------------------+-------------------------------------------+-------------+------------+------|
-| 1 | Arduino Microcontroller | Processes sensor data and controls communication modules | Yes | No | https://www.arduino.cc |
-| 2 | RF Communication Module | Enables wireless communication between vehicles | Yes | No | https://www.engineersgarage.com |
-| 3 | GPS Module | Determines vehicle location using satellite signals | Yes | No | https://www.electronicwings.com |
-| 4 | Ultrasonic Sensor | Detects nearby vehicles or obstacles using ultrasonic waves | Yes | No | https://www.instructables.com |
-| 5 | LCD Display | Displays warning messages and system status | Yes | No | https://www.arduino.cc |
-| 6 | Buzzer / LED Indicator | Generates alert signal to notify the driver | Yes | No | https://www.engineersgarage.com |
+| Sl.No | Components Used           | Working Principle Identified                                            | Electronics | Mechanical | Links                                                                                             |
+| ----- | ------------------------- | ----------------------------------------------------------------------- | ----------- | ---------- | ------------------------------------------------------------------------------------------------- |
+| 1     | Arduino Uno               | Microcontroller processes sensor data and controls system operations    | Yes         | No         | https://www.arduino.cc/en/Guide/ArduinoUno                                                        |
+| 2     | nRF24L01 RF Module        | Wireless communication between embedded devices using 2.4GHz RF signals | Yes         | No         | https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/ |
+| 3     | GPS Module NEO-6M         | Determines geographic location using satellite signals                  | Yes         | No         | https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino                       |
+| 4     | Ultrasonic Sensor HC-SR04 | Measures distance using ultrasonic sound waves                          | Yes         | No         | https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino        |
+| 5     | LCD Display 16×2          | Displays alerts and information to the driver                           | Yes         | No         | https://www.arduino.cc/en/Tutorial/LibraryExamples/HelloWorld                                     |
+| 6     | Buzzer Module             | Generates audible alerts when danger is detected                        | Yes         | No         | https://create.arduino.cc/projecthub/search?q=buzzer                                              |
 
+---
 
+** 5. Direct Solutions Available for the Need Statement
 
-** Direct Solutions Available for the Need Statement
+The following direct solutions can be used to address the need statement.
 
-Several direct solutions exist to improve vehicle safety through communication technologies.
+*Solution 1 – DSRC Communication*
+Vehicles exchange real-time safety messages using dedicated short range communication.
 
-Solution 1 – DSRC Based Communication
-Vehicles exchange real-time safety messages using dedicated short-range communication.
+*Solution 2 – Cellular V2X Systems*
+Vehicles communicate through cellular networks to share traffic and safety information.
 
-Solution 2 – Cellular V2X Communication
-Vehicles communicate using cellular networks such as 4G or 5G.
+*Solution 3 – RF Based Communication Systems*
+Low-cost RF modules can transmit safety signals between nearby vehicles.
 
-Solution 3 – RF Module Based Communication System
-Low-cost RF modules transmit signals between nearby vehicles to warn drivers.
+*Solution 4 – Sensor Based Collision Avoidance Systems*
+Sensors detect nearby vehicles and provide warning alerts to drivers.
 
-Solution 4 – Sensor Based Collision Avoidance
-Sensors detect nearby vehicles or obstacles and alert the driver.
+---
 
+** 6. Observations from Local Market and Surroundings
 
+| Sl.No | Observation                        | Description                                    |
+| ----- | ---------------------------------- | ---------------------------------------------- |
+| 1     | Parking sensor systems             | Ultrasonic sensors detect nearby obstacles     |
+| 2     | GPS navigation systems             | Provide real-time vehicle location information |
+| 3     | Smart vehicle dashboards           | Display driving information and alerts         |
+| 4     | Wireless IoT communication modules | Used in modern embedded communication systems  |
+| 5     | Emergency vehicle siren alerts     | Warn nearby drivers about ambulances           |
 
-** Observations from Local Market and Surroundings
+These observations helped in understanding how safety systems are integrated into modern vehicles.
 
-| Sl.No | Observation | Description |
-|-------+-------------+-------------|
-| 1 | Car parking sensors | Vehicles use ultrasonic sensors to detect nearby obstacles |
-| 2 | GPS navigation systems | Used for real-time location tracking and navigation |
-| 3 | Smart vehicle dashboards | Display alerts and driving information |
-| 4 | Wireless communication modules | Used in IoT and wireless communication systems |
-| 5 | Emergency vehicle alert systems | Warn nearby drivers about approaching ambulances |
+---
 
-These observations helped in identifying useful features for the V2V communication system.
+** 7. Cost Estimation for Existing Solutions
 
+| Component                 | Estimated Cost (INR) |
+| ------------------------- | -------------------- |
+| Arduino Uno               | 600                  |
+| nRF24L01 RF Module        | 350                  |
+| GPS Module NEO-6M         | 700                  |
+| Ultrasonic Sensor HC-SR04 | 120                  |
+| LCD Display               | 200                  |
+| Buzzer                    | 80                   |
+| Miscellaneous Components  | 600                  |
 
-** Cost Estimation for Existing Solutions
+Estimated Total Cost : *2650 – 3000 INR*
 
-| Component | Estimated Cost (INR) |
-|-----------+----------------------|
-| Arduino Microcontroller | 600 |
-| RF Communication Module | 400 |
-| GPS Module | 800 |
-| Ultrasonic Sensor | 150 |
-| LCD Display | 250 |
-| Buzzer / LED Indicator | 100 |
-| Power Supply and Miscellaneous Components | 700 |
-
-Estimated Total Cost : *3000 – 3500 INR*
-
-
+---
 
 ** References (IEEE Style)
 
-[1] Arduino Official Website. https://www.arduino.cc
+[1] Arduino, “Arduino Uno Guide.” https://www.arduino.cc/en/Guide/ArduinoUno
 
-[2] EngineersGarage RF Communication Projects. https://www.engineersgarage.com
+[2] Dejan Nedelkovski, “Arduino Wireless Communication using nRF24L01.” https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/
 
-[3] Instructables Arduino Projects. https://www.instructables.com
+[3] ElectronicWings, “GPS Module Interfacing with Arduino.” https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino
 
-[4] Arduino Forum. https://forum.arduino.cc
+[4] ElectronicWings, “Ultrasonic Sensor HC-SR04 Interfacing with Arduino.” https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino
 
-[5] Adafruit Community Forum. https://forums.adafruit.com
+[5] Arduino LCD Tutorial. https://www.arduino.cc/en/Tutorial/LibraryExamples/HelloWorld
 
-[6] ElectronicWings GPS Module with Arduino. https://www.electronicwings.com
+[6] Arduino Project Hub. https://create.arduino.cc/projecthub
 
-[7] YouTube Tutorials on Vehicle Communication Systems
+[7] Arduino Forum. https://forum.arduino.cc
+
+[8] Adafruit Community Forum. https://forums.adafruit.com
+
+
 
