@@ -1,7 +1,7 @@
 *4.1 ESTABLISHING FUNCTIONS*
 Table 1: List of all identified functions
 
-|*SL NO*.|*FUNCTIONS*|
+|*SL NO*. |*FUNCTIONS*|
 |1 | Sense nearby vehicle|
 |2|Measure distance between vehicles|
 |3|Detect driver lane change request|
@@ -17,40 +17,27 @@ Table 1: List of all identified functions
 
 *4.2 FUNCTION TREE*
 
-<img width="1012" height="677" alt="image" src="https://github.com/user-attachments/assets/265b6580-36cc-49f3-bc2f-bfd3e29eb54b" />
-
-*Function Clustering*
-<img width="1049" height="696" alt="image" src="https://github.com/user-attachments/assets/55f036bd-d680-4d6e-8a9a-f091471301bb" />
-
-*Sub Systems Identified*
 
 
 *4.3 MORPHOLOGICAL CHART*
 
-<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/cd63c815-f35e-4cae-b7ef-04851242b1b8" />
+<img width="980" height="653" alt="image" src="https://github.com/user-attachments/assets/cd63c815-f35e-4cae-b7ef-04851242b1b8" />
 
 *4.4 GENERATED CONCEPTS*
 
-DESIGN 1: 
-!url(alt)!
-<img width="1600" height="1204" alt="image" src="https://github.com/user-attachments/assets/27b8e173-e8d1-4889-a5f1-076a947c1aa3" />
-
+DESIGN 1:                                                   
+<img width="700" height="604" alt="image" src="https://github.com/user-attachments/assets/27b8e173-e8d1-4889-a5f1-076a947c1aa3" />
 
 DESIGN 2:
-!url(alt)!
-<img width="1280" height="1043" alt="image" src="https://github.com/user-attachments/assets/4b44d7fd-032b-4327-a741-d6728c3fced4" />
-
+<img width="740" height="623" alt="image" src="https://github.com/user-attachments/assets/4b44d7fd-032b-4327-a741-d6728c3fced4" />
 
 DESIGN 3:
-!url(alt)!
-<img width="1006" height="754" alt="image" src="https://github.com/user-attachments/assets/1f304af1-f886-4cc7-99b4-d84238c5a458" />
-
+<img width="706" height="554" alt="image" src="https://github.com/user-attachments/assets/1f304af1-f886-4cc7-99b4-d84238c5a458" />
 
 DESIGN 4:
-!url(alt)!
-<img width="1280" height="1061" alt="image" src="https://github.com/user-attachments/assets/e3490a84-1e00-41d3-9d09-cc2a0e24c538" />
+<img width="780" height="561" alt="image" src="https://github.com/user-attachments/assets/e3490a84-1e00-41d3-9d09-cc2a0e24c538" />
 
 
 DESIGN 5:
-!url(alt)!
-<img width="1280" height="988" alt="image" src="https://github.com/user-attachments/assets/a66f5585-b45c-4266-b435-a061616b56cf" />
+
+<img width="780" height="588" alt="image" src="https://github.com/user-attachments/assets/a66f5585-b45c-4266-b435-a061616b56cf" />
