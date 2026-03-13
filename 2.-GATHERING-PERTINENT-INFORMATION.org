@@ -6,7 +6,6 @@ Before proceeding further in the design process, it is important to collect all 
 
 For the *Vehicle-to-Vehicle (V2V) Communication System*, information was gathered from multiple sources such as technical websites, journals, DIY engineering platforms, online forums and video demonstrations.
 
----
 
 ** Information Sources Searched
 
@@ -21,7 +20,7 @@ The following sources were used to collect information related to the project:
 
 These sources helped in understanding communication technologies, sensors, microcontrollers and real-time vehicle safety systems.
 
----
+
 
 ** Existing Solutions to the Problem
 
@@ -34,7 +33,7 @@ Several technologies already exist that enable communication between vehicles to
 
 These technologies allow vehicles to exchange information such as position, speed and emergency alerts to reduce accidents.
 
----
+
 
 ** DIY Projects Referenced
 
@@ -48,7 +47,7 @@ The following engineering and DIY platforms were referred to while gathering inf
 
 More than *15 webpages and tutorials* were reviewed to understand the implementation of wireless communication between devices.
 
----
+
 
 ** Components and Sub-components Required
 
@@ -65,7 +64,7 @@ Based on the information gathered, the following components are required for the
 
 Each component helps in sensing, communication, data processing and alert generation.
 
----
+
 
 ** Table 1: Information Collected by Various Sources
 
@@ -78,7 +77,7 @@ Each component helps in sensing, communication, data processing and alert genera
 | 5 | LCD Display | Displays warning messages and system status | Yes | No | https://www.arduino.cc |
 | 6 | Buzzer / LED Indicator | Generates alert signal to notify the driver | Yes | No | https://www.engineersgarage.com |
 
----
+
 
 ** Direct Solutions Available for the Need Statement
 
@@ -96,7 +95,7 @@ Low-cost RF modules transmit signals between nearby vehicles to warn drivers.
 Solution 4 – Sensor Based Collision Avoidance
 Sensors detect nearby vehicles or obstacles and alert the driver.
 
----
+
 
 ** Observations from Local Market and Surroundings
 
@@ -110,7 +109,6 @@ Sensors detect nearby vehicles or obstacles and alert the driver.
 
 These observations helped in identifying useful features for the V2V communication system.
 
----
 
 ** Cost Estimation for Existing Solutions
 
@@ -126,7 +124,7 @@ These observations helped in identifying useful features for the V2V communicati
 
 Estimated Total Cost : *3000 – 3500 INR*
 
----
+
 
 ** References (IEEE Style)
 
