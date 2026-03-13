@@ -1,4 +1,4 @@
-* Pertinent Information Gathering Document
+Pertinent Information Gathering Document
 
 *Gathering Pertinent Information*
 
@@ -47,9 +47,13 @@ Several engineering tutorials and DIY projects were studied to understand the im
 
  https://create.arduino.cc/projecthub
  https://www.instructables.com/Arduino-Ultrasonic-Sensor-Tutorial/
+
  https://www.engineersgarage.com/arduino-rf-communication-project/
+
  https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino
+
  https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino
+
  https://forum.arduino.cc
  https://forums.adafruit.com
 
@@ -74,7 +78,7 @@ These components collectively enable sensing, communication, processing and aler
 
 
 
-** Table 1: Information Collected by Various Sources
+Table 1: Information Collected by Various Sources
 
 | *Sl.No* | *Components Used*           | *Working Principle Identified*                                            | *Electronics* | *Mechanical* | *Links*                                                                                             |
 | 1     | Arduino Uno               | Microcontroller processes sensor data and controls system operations    | Yes         | No         | https://www.arduino.cc/en/Guide/ArduinoUno                                                        |
@@ -131,7 +135,7 @@ These observations helped in understanding how safety systems are integrated int
 Estimated Total Cost : *2650 – 3000 INR*
 
 
-** References (IEEE Style)
+References (IEEE Style)
 
 [1] Arduino, “Arduino Uno Guide.” https://www.arduino.cc/en/Guide/ArduinoUno
 
