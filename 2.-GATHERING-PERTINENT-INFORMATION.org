@@ -6,7 +6,7 @@ Before proceeding with the design process, it is essential to gather relevant in
 
 For the *Vehicle-to-Vehicle (V2V) Communication System*, information was gathered from multiple engineering resources such as research articles, electronics tutorials, DIY project platforms, and engineering forums. The collected information helps in identifying appropriate components, working mechanisms, and design requirements.
 
----
+
 
 ** 1. Information Sources Searched
 
@@ -21,7 +21,7 @@ The following sources were used to collect information relevant to the project.
 
 These sources helped in understanding microcontrollers, wireless communication technologies, sensors, and embedded systems used for vehicle safety.
 
----
+
 
 ** 2. Existing Solutions to the Problem
 
@@ -39,7 +39,7 @@ Several technologies are already used in modern transportation systems to enable
 4. *Sensor Based Collision Detection Systems*
    Modern vehicles use sensors such as ultrasonic sensors and radar systems to detect nearby obstacles and prevent collisions.
 
----
+
 
 ** 3. DIY Projects and Technical References
 
@@ -55,7 +55,7 @@ Several engineering tutorials and DIY projects were studied to understand the im
 
 More than *15 engineering tutorials and webpages* were reviewed to understand the working of wireless communication modules and embedded systems.
 
----
+
 
 ** 4. Components and Sub-components Required
 
@@ -72,12 +72,11 @@ Based on the information gathered, the following components are required to impl
 
 These components collectively enable sensing, communication, processing and alert generation.
 
----
+
 
 ** Table 1: Information Collected by Various Sources
 
-| Sl.No | Components Used           | Working Principle Identified                                            | Electronics | Mechanical | Links                                                                                             |
-| ----- | ------------------------- | ----------------------------------------------------------------------- | ----------- | ---------- | ------------------------------------------------------------------------------------------------- |
+| *Sl.No* | *Components Used*           | *Working Principle Identified*                                            | *Electronics* | *Mechanical* | *Links*                                                                                             |
 | 1     | Arduino Uno               | Microcontroller processes sensor data and controls system operations    | Yes         | No         | https://www.arduino.cc/en/Guide/ArduinoUno                                                        |
 | 2     | nRF24L01 RF Module        | Wireless communication between embedded devices using 2.4GHz RF signals | Yes         | No         | https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/ |
 | 3     | GPS Module NEO-6M         | Determines geographic location using satellite signals                  | Yes         | No         | https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino                       |
@@ -85,7 +84,7 @@ These components collectively enable sensing, communication, processing and aler
 | 5     | LCD Display 16×2          | Displays alerts and information to the driver                           | Yes         | No         | https://www.arduino.cc/en/Tutorial/LibraryExamples/HelloWorld                                     |
 | 6     | Buzzer Module             | Generates audible alerts when danger is detected                        | Yes         | No         | https://create.arduino.cc/projecthub/search?q=buzzer                                              |
 
----
+
 
 ** 5. Direct Solutions Available for the Need Statement
 
@@ -103,12 +102,11 @@ Low-cost RF modules can transmit safety signals between nearby vehicles.
 *Solution 4 – Sensor Based Collision Avoidance Systems*
 Sensors detect nearby vehicles and provide warning alerts to drivers.
 
----
+
 
 ** 6. Observations from Local Market and Surroundings
 
-| Sl.No | Observation                        | Description                                    |
-| ----- | ---------------------------------- | ---------------------------------------------- |
+| *Sl.No* | *Observation*                        | *Description*                                    |
 | 1     | Parking sensor systems             | Ultrasonic sensors detect nearby obstacles     |
 | 2     | GPS navigation systems             | Provide real-time vehicle location information |
 | 3     | Smart vehicle dashboards           | Display driving information and alerts         |
@@ -117,12 +115,11 @@ Sensors detect nearby vehicles and provide warning alerts to drivers.
 
 These observations helped in understanding how safety systems are integrated into modern vehicles.
 
----
+
 
 ** 7. Cost Estimation for Existing Solutions
 
-| Component                 | Estimated Cost (INR) |
-| ------------------------- | -------------------- |
+| *Component*                 | *Estimated Cost (INR)* |
 | Arduino Uno               | 600                  |
 | nRF24L01 RF Module        | 350                  |
 | GPS Module NEO-6M         | 700                  |
@@ -133,7 +130,6 @@ These observations helped in understanding how safety systems are integrated int
 
 Estimated Total Cost : *2650 – 3000 INR*
 
----
 
 ** References (IEEE Style)
 
