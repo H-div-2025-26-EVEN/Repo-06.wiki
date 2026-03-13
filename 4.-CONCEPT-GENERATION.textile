@@ -19,6 +19,12 @@ Table 1: List of all identified functions
 
 <img width="1012" height="677" alt="image" src="https://github.com/user-attachments/assets/265b6580-36cc-49f3-bc2f-bfd3e29eb54b" />
 
+*Function Clustering*
+<img width="1049" height="696" alt="image" src="https://github.com/user-attachments/assets/55f036bd-d680-4d6e-8a9a-f091471301bb" />
+
+*Sub Systems Identified*
+
+
 *4.3 MORPHOLOGICAL CHART*
 
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/cd63c815-f35e-4cae-b7ef-04851242b1b8" />
