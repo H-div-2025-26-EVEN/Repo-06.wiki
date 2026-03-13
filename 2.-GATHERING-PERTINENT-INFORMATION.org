@@ -12,12 +12,12 @@ For the *Vehicle-to-Vehicle (V2V) Communication System*, information was gathere
 
 The following sources were used to collect information relevant to the project.
 
-* Internet technical tutorials on wireless communication systems
-* Arduino official documentation and project hub
-* Electronics engineering tutorials from ElectronicWings and EngineersGarage
-* DIY project platforms such as Instructables
-* Engineering forums including Arduino Forum and Adafruit Community
-* Video demonstrations explaining RF communication modules and sensors
+Internet technical tutorials on wireless communication systems
+Arduino official documentation and project hub
+Electronics engineering tutorials from ElectronicWings and EngineersGarage
+DIY project platforms such as Instructables
+Engineering forums including Arduino Forum and Adafruit Community
+Video demonstrations explaining RF communication modules and sensors
 
 These sources helped in understanding microcontrollers, wireless communication technologies, sensors, and embedded systems used for vehicle safety.
 
@@ -45,13 +45,13 @@ Several technologies are already used in modern transportation systems to enable
 
 Several engineering tutorials and DIY projects were studied to understand the implementation of wireless communication systems.
 
-* https://create.arduino.cc/projecthub
-* https://www.instructables.com/Arduino-Ultrasonic-Sensor-Tutorial/
-* https://www.engineersgarage.com/arduino-rf-communication-project/
-* https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino
-* https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino
-* https://forum.arduino.cc
-* https://forums.adafruit.com
+ https://create.arduino.cc/projecthub
+ https://www.instructables.com/Arduino-Ultrasonic-Sensor-Tutorial/
+ https://www.engineersgarage.com/arduino-rf-communication-project/
+ https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino
+ https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino
+ https://forum.arduino.cc
+ https://forums.adafruit.com
 
 More than *15 engineering tutorials and webpages* were reviewed to understand the working of wireless communication modules and embedded systems.
 
@@ -61,14 +61,14 @@ More than *15 engineering tutorials and webpages* were reviewed to understand th
 
 Based on the information gathered, the following components are required to implement the V2V communication system.
 
-* Arduino Uno microcontroller for data processing
-* nRF24L01 RF communication module for wireless data transmission
-* GPS module NEO-6M for vehicle location tracking
-* Ultrasonic sensor HC-SR04 for detecting nearby vehicles
-* LCD display 16×2 for displaying alert messages
-* Buzzer module for driver warning alerts
-* Power supply module
-* Vehicle dashboard interface
+ Arduino Uno microcontroller for data processing
+ nRF24L01 RF communication module for wireless data transmission
+ GPS module NEO-6M for vehicle location tracking
+ Ultrasonic sensor HC-SR04 for detecting nearby vehicles
+ LCD display 16×2 for displaying alert messages
+ Buzzer module for driver warning alerts
+ Power supply module
+ Vehicle dashboard interface
 
 These components collectively enable sensing, communication, processing and alert generation.
 
