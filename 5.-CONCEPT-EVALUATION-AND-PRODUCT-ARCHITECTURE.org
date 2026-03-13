@@ -18,3 +18,13 @@ Write PUGH chart for the 5 alternative designs shown in figures
 ||Portability|0|Raspberry Pi and camera system give average portability|
 ||Use of standard|0|Uses commonly available components like Raspberry Pi and Bluetooth.|
 ||Cost|-|Raspberry Pi and camera modules increase system cost|
+|2|Ease of use|0|Similar user interaction as Design 1.|
+||Safety|0|Camera detection with cellular communication provides similar safety capability as the reference design.|
+||Portability|0|Similar hardware complexity as Design 1, so portability is comparable.|
+||Use of standard|0|Cellular modules are standard but require additional configuration|
+||Cost|0|Cellular communication modules add cost but remain moderate|
+|||||
+|||||
+|||||
+|||||
+|||||
