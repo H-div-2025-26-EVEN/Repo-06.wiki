@@ -10,8 +10,7 @@ Design a low-cost Vehicle-to-Vehicle (V2V) communication system to improve drive
 
 ### Table 1: Questions and answers
 
-| Sl.No | Questions | Answer | Objective / Function / Constraint |
-|------|-----------|--------|----------------------------------|
+| *Sl.No*| *Questions* | *Answer* | *Objective / Function / Constraint* |
 | 1 | Should the system be automatic or manual? | The system should work automatically | Objective |
 | 2 | Should the system communicate with nearby vehicles? | Yes, it should communicate with nearby vehicles | Objective |
 | 3 | What should be the maximum communication range? | Around 50 meters | Constraint |
