@@ -28,4 +28,13 @@ Write PUGH chart for the 5 alternative designs shown in figures
 ||use of standard|0|DSRC communication is specialized but still within standard automotive technology|
 ||Portability|+|Uses efficient communication and compact processing, making the design slightly more portable.|
 ||Cost|0|Image processing systems increase cost slightly but remain comparable|
-
+|4|Safety|+|Radar distance measurement is more reliable in different lighting and weather conditions, improving safety|
+||Ease of use|+|Dashboard alerts give clear visual information to the driver, improving usability.|
+||Use of standard|0|Radar modules and Arduino are widely available components.|
+||Portability|0|Radar modules and Arduino create moderate hardware size similar to the baseline|
+||Cost|0|Radar sensors are moderately priced|
+|5|Safety|+|ESP32 and ultrasonic sensor are compact, but overall prototype size remains similar to other concepts|
+||Ease of use|0|LED warning lights provide simple and quick visual indication, making the system very easy to understand.|
+||Use of standard|+|ESP32, ultrasonic sensor, and LEDs are inexpensive and widely used standard components|
+||Portability|+|ESP32 and ultrasonic sensor are compact, but overall prototype size remains similar to other concepts.|
+||Cost|+|Ultrasonic sensors, ESP32, and LEDs are low-cost components, making the design the most economical|
