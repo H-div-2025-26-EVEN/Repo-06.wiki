@@ -1,6 +1,6 @@
 * Pertinent Information Gathering Document
 
-** Gathering Pertinent Information
+*Gathering Pertinent Information*
 
 Before proceeding with the design process, it is essential to gather relevant information related to the problem statement. Many novice designers skip this step and directly start generating solutions. However, collecting technical information helps designers understand the problem clearly and identify existing technologies, limitations, and potential improvements.
 
