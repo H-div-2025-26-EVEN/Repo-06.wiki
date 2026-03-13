@@ -28,3 +28,4 @@ Write PUGH chart for the 5 alternative designs shown in figures
 ||use of standard|0|DSRC communication is specialized but still within standard automotive technology|
 ||Portability|+|Uses efficient communication and compact processing, making the design slightly more portable.|
 ||Cost|0|Image processing systems increase cost slightly but remain comparable|
+
