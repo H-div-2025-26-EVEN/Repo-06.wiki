@@ -1,154 +1,211 @@
 * Pertinent Information Gathering Document
 
+** Project Title
+
+Zombie Maze Bot using M2M Communication and Robotics
+
 ** Gathering Pertinent Information
 
-Before proceeding with the design process, it is important to gather relevant information related to the problem statement. Many beginners directly start building the solution without studying the existing technologies and working principles. However, collecting technical information helps in understanding the project clearly and selecting suitable components.
+Before proceeding with the design process, it is important to gather relevant information related to the problem statement. Many beginners directly start building the solution without studying the available technologies, existing systems, component working principles and design limitations.
 
-For the Zombie Maze Bot project, information was gathered from technical tutorials, electronics documentation, DIY robotics projects, ESP32 web server examples, servo motor references and embedded system resources. The collected information helped in understanding mobile-based robot control, ESP32 IP webpage communication, ultrasonic obstacle detection, motor driver control, laptop-based game interaction and servo-controlled zombie gate operation.
+For the Zombie Maze Bot project, information was gathered from robotics tutorials, ESP32 web server examples, motor driver references, ultrasonic sensor tutorials, servo motor specifications, web-based game development resources and DIY robot car projects.
+
+The collected information helped in understanding:
+
+| Sl.No | Area Studied | Importance in Project |
+|-
+| 1 | ESP32 Wi-Fi web server | Used for mobile webpage control and maze gate control |
+| 2 | 2WD robot car mechanism | Used for bot movement inside the maze |
+| 3 | L298N motor driver | Used to control BO motors |
+| 4 | Ultrasonic sensor | Used to detect zombie or obstacle |
+| 5 | SG90 servo motor | Used to open zombie gates |
+| 6 | HTML, CSS and JavaScript game | Used for laptop-based zombie mini game |
+| 7 | Foam board maze structure | Used for lightweight and low-cost maze construction |
+
+This information helped in selecting suitable components, understanding the working mechanism and designing an affordable interactive robotics system.
+
+---
 
 ** 1. Information Sources Searched
 
-The following sources were used to collect information relevant to the project:
+The following technical sources were referred to understand the project requirements and possible solutions.
 
-* ESP32 Wi-Fi Access Point and web server documentation
-* Arduino and ESP32 robotics tutorials
-* Tutorials on L298N motor driver control
-* Tutorials on ultrasonic sensor obstacle detection
-* SG90 servo motor specifications and usage references
-* DIY robot car projects
-* Web-based mini game development using HTML, CSS and JavaScript
-* Engineering forums and electronics communities
-
-These sources helped in understanding microcontrollers, Wi-Fi webpage control, motor driving, obstacle sensing, servo automation and interactive game-based control.
-
-** 2. Existing Solutions to the Problem
-
-Several existing solutions are related to the Zombie Maze Bot project.
-
-*** 2.1 Wi-Fi Controlled Robot
-
-Wi-Fi controlled robots use a microcontroller such as ESP32 to create a local webpage. The user opens the IP address in a mobile browser and controls the robot using buttons such as forward, backward, left, right and stop.
-
-*** 2.2 Bluetooth Controlled Robot
-
-Bluetooth controlled robots use modules such as HC-05 or built-in Bluetooth to receive commands from a mobile phone. This method is simple, but Wi-Fi control using ESP32 gives a better webpage-based interface.
-
-*** 2.3 Line Follower Maze Robot
-
-Line follower robots use IR sensors to follow a black line automatically. This was one possible solution, but our final version uses mobile-based remote control through ESP32 IP webpage.
-
-*** 2.4 Ultrasonic Obstacle Detection System
-
-Ultrasonic sensors are commonly used in robots to detect obstacles. In our project, the ultrasonic sensor is used to detect the zombie or obstacle in front of the bot.
-
-*** 2.5 Servo Controlled Gate System
-
-Servo motors are used in small automation systems to open and close gates. In our project, SG90 servo motors are used to open zombie gates after the user wins the laptop game.
-
-*** 2.6 Game-Based Interactive Control
-
-Web-based mini games can be created using HTML, CSS and JavaScript. In our project, the laptop game is used as an interaction system. When the user wins the game, the laptop sends a signal to the maze ESP32 and the servo motor opens the zombie gate.
-
-** 3. DIY Projects and Technical References
-
-Several technical tutorials and DIY projects were studied to understand the implementation of the system.
-
-The major references studied were related to:
-
-* ESP32 Access Point mode
-* ESP32 web server control
-* L298N motor driver with DC motors
-* BO motor based 2WD robot car
-* HC-SR04 ultrasonic sensor
-* SG90 servo motor
-* Web-based HTML game design
-* Servo-controlled gate mechanism
-* Mobile webpage robot control
-
-These references helped in selecting the components and deciding the working mechanism of the Zombie Maze Bot.
-
-** 4. Components and Sub-components Required
-
-Based on the information gathered, the following components are required to implement the Zombie Maze Bot project.
-
-| Sl.No | Component | Purpose |
+| Sl.No | Source Category | Information Collected |
 |-
-| 1 | 2WD car kit | Main bot body and movement platform |
-| 2 | BO motors | Used for bot movement |
-| 3 | ESP32 for bot control | Creates IP webpage and controls bot movement |
-| 4 | L298N motor driver | Controls the two BO motors |
-| 5 | Ultrasonic sensor | Detects zombie or obstacle in front of bot |
-| 6 | 12V power bank | Powers the bot section |
-| 7 | ESP32 for maze control | Controls the zombie gate servo motors |
-| 8 | SG90 servo motors | Opens the zombie gates |
-| 9 | External 5V adapter | Powers the servo motors |
-| 10 | Breadboard | Used for circuit connections |
-| 11 | Jumper wires | Used for signal and power connections |
-| 12 | Laptop | Runs the zombie mini game |
-| 13 | Mobile phone | Controls the bot using ESP32 IP webpage |
-| 14 | Foam board | Used for maze base and maze borders |
-| 15 | Nylon rod stands | Used to support the maze structure |
-| 16 | L-shape steel clips | Used to attach maze borders |
-| 17 | Nuts and screws | Used for fixing clips and mechanical parts |
-| 18 | Electric glue gun | Used as an assembly tool |
+| 1 | ESP32 documentation and tutorials | ESP32 Wi-Fi Access Point mode and web server control |
+| 2 | Arduino and ESP32 robotics tutorials | Robot movement, motor control and sensor integration |
+| 3 | L298N motor driver tutorials | Direction control of BO motors |
+| 4 | Ultrasonic sensor tutorials | Obstacle and zombie detection using distance measurement |
+| 5 | SG90 servo motor references | Servo angle control for zombie gate opening |
+| 6 | DIY robot car projects | 2WD car kit construction and control method |
+| 7 | Web development tutorials | Creating laptop-based mini games using HTML, CSS and JavaScript |
+| 8 | Electronics forums and project videos | Practical wiring, power supply and troubleshooting methods |
 
-** 5. Information Collected by Various Sources
+---
 
-Table 1: Information Collected by Various Sources
+** 2. Existing Solutions Related to the Problem
 
-| Sl.No | Components Used | Working Principle Identified | Electronics | Mechanical | Reference Area |
+Several existing systems are related to the Zombie Maze Bot concept. These systems helped us understand possible approaches before selecting the final design.
+
+| Sl.No | Existing Solution | Description | Relevance to Our Project |
 |-
-| 1 | ESP32 | Creates Wi-Fi network and IP webpage for control | Yes | No | ESP32 Wi-Fi and web server documentation |
-| 2 | L298N motor driver | Controls direction of BO motors using ESP32 signals | Yes | No | Motor driver tutorials |
-| 3 | BO motors | Provide movement to the 2WD bot | Yes | Yes | DIY robot car projects |
-| 4 | Ultrasonic sensor | Measures distance by sending and receiving ultrasonic waves | Yes | No | Ultrasonic sensor tutorials |
-| 5 | SG90 servo motor | Rotates to open zombie gate | Yes | Yes | Servo motor references |
-| 6 | Laptop mini game | Sends signal to ESP32 when user wins the game | Yes | No | HTML, CSS and JavaScript game examples |
-| 7 | Mobile phone | Sends movement commands to bot ESP32 through webpage | Yes | No | ESP32 mobile control projects |
-| 8 | Foam board maze | Provides maze path and structure for the bot | No | Yes | Model-making and project design |
-| 9 | L-shape clips, nuts and screws | Fix maze borders to the base | No | Yes | Mechanical assembly methods |
+| 1 | Wi-Fi controlled robot | Robot is controlled through a webpage using Wi-Fi | Used for mobile-based bot control |
+| 2 | Bluetooth controlled robot | Robot is controlled using Bluetooth commands | Alternative method, but less professional than webpage control |
+| 3 | Line follower robot | Robot follows a black line using IR sensors | Initial idea, but final design uses mobile webpage control |
+| 4 | Ultrasonic obstacle detection robot | Robot detects objects using ultrasonic sensor | Used for detecting zombie or obstacle |
+| 5 | Servo controlled gate system | Gate opens or closes using servo motor | Used for zombie gate mechanism |
+| 6 | Web-based mini game | Browser game created using HTML, CSS and JavaScript | Used for audience interaction before opening gate |
 
-** 6. Direct Solutions Available for the Need Statement
+---
 
-*** Solution 1 - Fully Manual Robot
+** 3. Components and Sub-components Required
 
-The bot can be controlled using wired switches. This is simple, but it does not show proper M2M communication.
+Based on the information gathered, the following components are required for the Zombie Maze Bot project.
 
-*** Solution 2 - Bluetooth Controlled Robot
-
-The bot can be controlled using Bluetooth. This is affordable, but the webpage interface is less professional compared to ESP32 Wi-Fi control.
-
-*** Solution 3 - ESP32 Webpage Controlled Robot
-
-The ESP32 creates a Wi-Fi network and IP address webpage. The mobile phone connects to the ESP32 and controls the bot through browser buttons.
-
-This solution is selected for our project because it clearly demonstrates wireless control and M2M communication.
-
-*** Solution 4 - Fully Automatic Line Follower Bot
-
-The bot can automatically follow a black line using IR sensors. This is good for automation, but it gives less user control during demonstration.
-
-*** Solution 5 - Game-Based Servo Gate Control
-
-The user plays a game on the laptop. If the user wins, the laptop sends a signal to the maze ESP32. The ESP32 then rotates the servo motor and opens the zombie gate.
-
-This solution is selected because it makes the project interactive and attractive.
-
-** 7. Observations from Local Market and Surroundings
-
-| Sl.No | Observation | Description |
+| Sl.No | Component | Purpose | Type |
 |-
-| 1 | Remote control toy cars | Show how small cars can be controlled wirelessly |
-| 2 | Parking sensor systems | Use ultrasonic sensors to detect nearby obstacles |
-| 3 | Automatic gates | Use motors or servos to open and close barriers |
-| 4 | Web-controlled IoT devices | Use mobile or laptop browsers to control devices |
-| 5 | Game-based exhibition projects | Attract more audience because users can interact |
-| 6 | Lightweight model structures | Foam board and small supports are easy to build and modify |
-| 7 | Student robotics kits | 2WD car kits are commonly used for low-cost robot projects |
+| 1 | 2WD car kit | Main bot body and movement platform | Mechanical |
+| 2 | BO motors | Used for bot movement | Electro-mechanical |
+| 3 | ESP32 for bot control | Creates mobile control webpage using IP address | Electronics |
+| 4 | L298N motor driver | Controls two BO motors | Electronics |
+| 5 | Ultrasonic sensor | Detects zombie or obstacle in front of bot | Electronics |
+| 6 | 12V power bank | Powers the bot section | Power |
+| 7 | ESP32 for maze control | Receives game signal and controls servo motors | Electronics |
+| 8 | SG90 servo motors | Opens zombie gates | Electro-mechanical |
+| 9 | External 5V adapter | Powers the SG90 servo motors | Power |
+| 10 | Breadboard | Used for temporary circuit connections | Electronics |
+| 11 | Jumper wires | Used for signal and power connections | Electronics |
+| 12 | Laptop | Runs the zombie mini game | Control system |
+| 13 | Mobile phone | Controls the bot using ESP32 IP webpage | Control system |
+| 14 | Foam board | Used for maze base and borders | Mechanical |
+| 15 | Nylon rod stands | Used to support maze structure | Mechanical |
+| 16 | L-shape steel clips | Used to fix maze borders | Mechanical |
+| 17 | Nuts and screws | Used for mechanical fixing | Mechanical |
+| 18 | Electric glue gun | Used as an assembly tool | Tool |
 
-These observations helped us understand how robotics, wireless control and interactive systems can be combined in one project.
+---
 
-** 8. Cost Estimation for Proposed Solution
+** 4. Information Collected by Various Sources
+
+Table 1: Information collected for component selection
+
+| Sl.No | Component / System | Working Principle Identified | Electronics | Mechanical | Use in Project |
+|-
+| 1 | ESP32 | Creates Wi-Fi network and hosts IP webpage | Yes | No | Bot and maze control |
+| 2 | L298N motor driver | Controls motor direction using ESP32 signals | Yes | No | BO motor control |
+| 3 | BO motors | Convert electrical energy into rotational motion | Yes | Yes | Bot movement |
+| 4 | Ultrasonic sensor | Measures distance using ultrasonic sound waves | Yes | No | Zombie or obstacle detection |
+| 5 | SG90 servo motor | Rotates to a specific angle using PWM signal | Yes | Yes | Zombie gate opening |
+| 6 | Laptop game | Sends signal after successful game completion | Yes | No | User interaction |
+| 7 | Mobile webpage | Sends movement commands to ESP32 | Yes | No | Bot remote control |
+| 8 | Foam board maze | Provides lightweight maze structure | No | Yes | Maze base and border |
+| 9 | L-shape clips, nuts and screws | Provides strong mechanical fixing | No | Yes | Maze border support |
+
+---
+
+** 5. Direct Solutions Available for the Need Statement
+
+*** Solution 1: Fully Manual Wired Robot
+
+In this method, the bot can be controlled using wired switches. This is simple and low cost, but it does not show proper wireless communication or M2M concept.
+
+*** Solution 2: Bluetooth Controlled Robot
+
+In this method, the bot can be controlled using a Bluetooth module and mobile app. This is affordable, but it is less flexible than ESP32 webpage control.
+
+*** Solution 3: ESP32 Webpage Controlled Robot
+
+In this method, the ESP32 creates a Wi-Fi network and IP address webpage. The user opens the webpage on a mobile phone and controls the bot using buttons.
+
+This solution is selected for bot movement because it clearly demonstrates wireless control and M2M communication.
+
+*** Solution 4: Fully Automatic Line Follower Robot
+
+In this method, the robot follows a black line automatically using IR sensors. This was considered during the initial idea stage, but the final project uses mobile webpage control for better user interaction.
+
+*** Solution 5: Laptop Game-Based Servo Gate Control
+
+In this method, the user plays a mini game on the laptop. When the user wins, the laptop sends a signal to the ESP32. Then the ESP32 rotates the SG90 servo motor and opens the zombie gate.
+
+This solution is selected because it makes the project interactive, attractive and suitable for demonstration.
+
+---
+
+** 6. Final Selected Solution
+
+The final selected solution is an ESP32-based Zombie Maze Bot with mobile webpage control and laptop game-based zombie gate opening.
+
+The complete system is divided into two main sections:
+
+| Section | Description |
+|-
+| Bot section | Mobile phone controls the bot using ESP32 IP webpage |
+| Maze section | Laptop game sends signal to ESP32 to open zombie gates |
+
+*** Bot Section
+
+The bot section contains:
+
+* 2WD car kit
+* BO motors
+* ESP32
+* L298N motor driver
+* Ultrasonic sensor
+* 12V power bank
+* Connecting wires
+
+The mobile phone connects to the ESP32 IP webpage. Through this webpage, the user can control the bot movement such as forward, backward, left, right and stop.
+
+*** Maze Section
+
+The maze section contains:
+
+* ESP32
+* Breadboard
+* 3 SG90 servo motors
+* External 5V adapter
+* Laptop-based game
+* Foam board maze
+* Zombie gates
+
+When the user wins the laptop game, the laptop sends a signal to the maze ESP32. The ESP32 rotates the SG90 servo motor and opens the zombie gate.
+
+---
+
+** 7. System Working Flow
+
+| Step | Working Description |
+|-
+| 1 | The bot ESP32 creates an IP address webpage. |
+| 2 | The mobile phone connects to the ESP32 webpage. |
+| 3 | The user controls the bot movement using webpage buttons. |
+| 4 | The bot moves inside the foam board maze. |
+| 5 | The ultrasonic sensor detects the zombie or obstacle. |
+| 6 | The user stops the bot near the zombie gate. |
+| 7 | The user plays the zombie mini game on the laptop. |
+| 8 | If the user wins, the laptop sends a signal to the maze ESP32. |
+| 9 | The maze ESP32 activates the SG90 servo motor. |
+| 10 | The zombie gate opens. |
+| 11 | The bot continues moving through the maze. |
+| 12 | The same process repeats for the remaining zombie gates. |
+
+---
+
+** 8. Observations from Local Market and Surroundings
+
+| Sl.No | Observation | Description | Learning for Project |
+|-
+| 1 | Remote control toy cars | Small vehicles can be controlled wirelessly | Inspired mobile-based bot control |
+| 2 | Parking sensors | Ultrasonic sensors detect nearby obstacles | Used ultrasonic sensor for zombie detection |
+| 3 | Automatic gates | Gates can be opened using motors | Used SG90 servo for zombie gate |
+| 4 | IoT devices | Devices can be controlled using mobile webpages | Used ESP32 IP webpage |
+| 5 | Game-based exhibitions | Interactive projects attract more audience | Added laptop mini game |
+| 6 | Lightweight models | Foam board is easy to cut and carry | Used foam board for maze |
+| 7 | Student robotics kits | 2WD kits are affordable and easy to build | Used 2WD car kit for bot |
+
+---
+
+** 9. Cost Estimation for Proposed Solution
 
 | Sl.No | Component | Estimated Cost (INR) |
 |-
@@ -168,30 +225,78 @@ These observations helped us understand how robotics, wireless control and inter
 
 The estimated cost of the project is approximately:
 
+#+BEGIN_EXAMPLE
 3850 INR
+#+END_EXAMPLE
 
 The cost may vary depending on component quality and local availability.
 
-** 9. Final Selected Solution
+---
 
-The final selected solution is an ESP32-based Zombie Maze Bot with mobile webpage control and laptop game-based zombie gate opening.
+** 10. Advantages of Selected Solution
 
-The bot uses a 2WD car kit, BO motors, L298N motor driver, ESP32, ultrasonic sensor and 12V power bank. The mobile phone connects to the ESP32 IP webpage and controls the bot movement.
+| Sl.No | Advantage | Explanation |
+|-
+| 1 | Low cost | Uses affordable and easily available components |
+| 2 | Interactive | User plays a game to open zombie gate |
+| 3 | Demonstrates M2M communication | Mobile, laptop and ESP32 communicate with each other |
+| 4 | Easy to control | Bot is controlled through mobile webpage |
+| 5 | Modular design | Bot and maze sections work separately |
+| 6 | Easy to repair | Components can be replaced individually |
+| 7 | Exhibition friendly | Game and zombie gate make the project attractive |
 
-The maze uses another ESP32, three SG90 servo motors, breadboard, jumper wires and external 5V adapter. The laptop runs the zombie mini game. When the user wins the game, the laptop sends a signal to the maze ESP32, and the ESP32 rotates the servo motor to open the zombie gate.
+---
 
-** 10. References
+** 11. Limitations of Selected Solution
 
-[1] Espressif Systems, ESP32 Wi-Fi Access Point and Web Server Documentation.
+| Sl.No | Limitation | Possible Improvement |
+|-
+| 1 | Bot requires user control | Can be upgraded to semi-autonomous mode later |
+| 2 | Wi-Fi range is limited | Can use stronger Wi-Fi module or router |
+| 3 | Servo gates need stable power | Use 5V 3A adapter for better stability |
+| 4 | Foam board is not very strong | Can replace with acrylic or MDF in future |
+| 5 | Web game depends on laptop | Can later integrate game directly into ESP32 webpage |
 
-[2] Arduino Project Hub, L298N Motor Driver with Arduino.
+---
 
-[3] Arduino Project Hub, HC-SR04 Ultrasonic Sensor Tutorial.
+** 12. Final Outcome from Information Gathering
 
-[4] TowerPro, SG90 Micro Servo Motor Datasheet.
+After studying different solutions, the ESP32 webpage-controlled bot with laptop game-based servo gate opening was selected as the best solution.
 
-[5] Arduino and ESP32 robotics tutorials for mobile-controlled robot cars.
+This solution is suitable because it is:
 
-[6] HTML, CSS and JavaScript tutorials for browser-based mini game development.
+| Requirement | Fulfilled By |
+|-
+| Wireless bot control | ESP32 IP webpage |
+| Obstacle or zombie detection | Ultrasonic sensor |
+| Motor movement | BO motors with L298N motor driver |
+| Gate opening | SG90 servo motors |
+| Game interaction | Laptop-based mini game |
+| M2M communication | Mobile to ESP32 and laptop to ESP32 |
+| Low cost | 2WD kit, ESP32, foam board and basic electronics |
+| Demonstration value | Interactive zombie maze concept |
 
-[7] DIY robotics and embedded system project references.
+---
+
+** 13. References
+
+| Sl.No | Reference Area | Purpose |
+|-
+| 1 | ESP32 Wi-Fi Access Point documentation | Understanding IP webpage control |
+| 2 | ESP32 web server examples | Creating mobile control webpage |
+| 3 | L298N motor driver tutorials | Understanding BO motor control |
+| 4 | Ultrasonic sensor tutorials | Understanding distance measurement |
+| 5 | SG90 servo motor datasheet | Understanding servo torque and angle control |
+| 6 | DIY 2WD robot car projects | Understanding robot chassis and wiring |
+| 7 | HTML, CSS and JavaScript tutorials | Creating laptop mini game |
+| 8 | Electronics forums and project videos | Understanding practical issues and troubleshooting |
+
+---
+
+** 14. Conclusion
+
+The pertinent information gathered helped in selecting the correct components and working mechanism for the Zombie Maze Bot project.
+
+The final design uses an ESP32-controlled 2WD robot car for movement and another ESP32-based maze system for opening zombie gates. The bot is controlled through a mobile phone using the ESP32 IP webpage. The zombie gates are opened by SG90 servo motors when the user wins the laptop game.
+
+This project combines robotics, M2M communication, web control, ultrasonic sensing, servo automation, game interaction and mechanical design. The selected solution is affordable, interactive, easy to demonstrate and suitable for a student engineering project.
