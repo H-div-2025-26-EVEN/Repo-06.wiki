@@ -1,157 +1,197 @@
-Pertinent Information Gathering Document
+* Pertinent Information Gathering Document
 
-*Gathering Pertinent Information*
+** Gathering Pertinent Information
 
-Before proceeding with the design process, it is essential to gather relevant information related to the problem statement. Many novice designers skip this step and directly start generating solutions. However, collecting technical information helps designers understand the problem clearly and identify existing technologies, limitations, and potential improvements.
+Before proceeding with the design process, it is important to gather relevant information related to the problem statement. Many beginners directly start building the solution without studying the existing technologies and working principles. However, collecting technical information helps in understanding the project clearly and selecting suitable components.
 
-For the *Vehicle-to-Vehicle (V2V) Communication System*, information was gathered from multiple engineering resources such as research articles, electronics tutorials, DIY project platforms, and engineering forums. The collected information helps in identifying appropriate components, working mechanisms, and design requirements.
-
-
+For the Zombie Maze Bot project, information was gathered from technical tutorials, electronics documentation, DIY robotics projects, ESP32 web server examples, servo motor references and embedded system resources. The collected information helped in understanding mobile-based robot control, ESP32 IP webpage communication, ultrasonic obstacle detection, motor driver control, laptop-based game interaction and servo-controlled zombie gate operation.
 
 ** 1. Information Sources Searched
 
-The following sources were used to collect information relevant to the project.
+The following sources were used to collect information relevant to the project:
 
-Internet technical tutorials on wireless communication systems
-Arduino official documentation and project hub
-Electronics engineering tutorials from ElectronicWings and EngineersGarage
-DIY project platforms such as Instructables
-Engineering forums including Arduino Forum and Adafruit Community
-Video demonstrations explaining RF communication modules and sensors
+* ESP32 Wi-Fi Access Point and web server documentation
+* Arduino and ESP32 robotics tutorials
+* Tutorials on L298N motor driver control
+* Tutorials on ultrasonic sensor obstacle detection
+* SG90 servo motor specifications and usage references
+* DIY robot car projects
+* Web-based mini game development using HTML, CSS and JavaScript
+* Engineering forums and electronics communities
 
-These sources helped in understanding microcontrollers, wireless communication technologies, sensors, and embedded systems used for vehicle safety.
-
-
+These sources helped in understanding microcontrollers, Wi-Fi webpage control, motor driving, obstacle sensing, servo automation and interactive game-based control.
 
 ** 2. Existing Solutions to the Problem
 
-Several technologies are already used in modern transportation systems to enable communication between vehicles.
+Several existing solutions are related to the Zombie Maze Bot project.
 
-1. *Dedicated Short Range Communication (DSRC)*
-   DSRC is a wireless communication technology used in intelligent transportation systems for direct communication between vehicles and roadside infrastructure.
+*** 2.1 Wi-Fi Controlled Robot
 
-2. *Cellular Vehicle-to-Everything (C-V2X)*
-   C-V2X uses cellular networks such as 4G and 5G to enable communication between vehicles, infrastructure, pedestrians, and networks.
+Wi-Fi controlled robots use a microcontroller such as ESP32 to create a local webpage. The user opens the IP address in a mobile browser and controls the robot using buttons such as forward, backward, left, right and stop.
 
-3. *RF Communication Modules*
-   Low-cost RF modules such as nRF24L01 enable wireless data transmission between embedded devices and can be used for prototype V2V communication systems.
+*** 2.2 Bluetooth Controlled Robot
 
-4. *Sensor Based Collision Detection Systems*
-   Modern vehicles use sensors such as ultrasonic sensors and radar systems to detect nearby obstacles and prevent collisions.
+Bluetooth controlled robots use modules such as HC-05 or built-in Bluetooth to receive commands from a mobile phone. This method is simple, but Wi-Fi control using ESP32 gives a better webpage-based interface.
 
+*** 2.3 Line Follower Maze Robot
 
+Line follower robots use IR sensors to follow a black line automatically. This was one possible solution, but our final version uses mobile-based remote control through ESP32 IP webpage.
+
+*** 2.4 Ultrasonic Obstacle Detection System
+
+Ultrasonic sensors are commonly used in robots to detect obstacles. In our project, the ultrasonic sensor is used to detect the zombie or obstacle in front of the bot.
+
+*** 2.5 Servo Controlled Gate System
+
+Servo motors are used in small automation systems to open and close gates. In our project, SG90 servo motors are used to open zombie gates after the user wins the laptop game.
+
+*** 2.6 Game-Based Interactive Control
+
+Web-based mini games can be created using HTML, CSS and JavaScript. In our project, the laptop game is used as an interaction system. When the user wins the game, the laptop sends a signal to the maze ESP32 and the servo motor opens the zombie gate.
 
 ** 3. DIY Projects and Technical References
 
-Several engineering tutorials and DIY projects were studied to understand the implementation of wireless communication systems.
+Several technical tutorials and DIY projects were studied to understand the implementation of the system.
 
- https://create.arduino.cc/projecthub
- https://www.instructables.com/Arduino-Ultrasonic-Sensor-Tutorial/
+The major references studied were related to:
 
- https://www.engineersgarage.com/arduino-rf-communication-project/
+* ESP32 Access Point mode
+* ESP32 web server control
+* L298N motor driver with DC motors
+* BO motor based 2WD robot car
+* HC-SR04 ultrasonic sensor
+* SG90 servo motor
+* Web-based HTML game design
+* Servo-controlled gate mechanism
+* Mobile webpage robot control
 
- https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino
-
- https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino
-
- https://forum.arduino.cc
- https://forums.adafruit.com
-
-More than *15 engineering tutorials and webpages* were reviewed to understand the working of wireless communication modules and embedded systems.
-
-
+These references helped in selecting the components and deciding the working mechanism of the Zombie Maze Bot.
 
 ** 4. Components and Sub-components Required
 
-Based on the information gathered, the following components are required to implement the V2V communication system.
+Based on the information gathered, the following components are required to implement the Zombie Maze Bot project.
 
- Arduino Uno microcontroller for data processing
- nRF24L01 RF communication module for wireless data transmission
- GPS module NEO-6M for vehicle location tracking
- Ultrasonic sensor HC-SR04 for detecting nearby vehicles
- LCD display 16×2 for displaying alert messages
- Buzzer module for driver warning alerts
- Power supply module
- Vehicle dashboard interface
+| Sl.No | Component | Purpose |
+|-
+| 1 | 2WD car kit | Main bot body and movement platform |
+| 2 | BO motors | Used for bot movement |
+| 3 | ESP32 for bot control | Creates IP webpage and controls bot movement |
+| 4 | L298N motor driver | Controls the two BO motors |
+| 5 | Ultrasonic sensor | Detects zombie or obstacle in front of bot |
+| 6 | 12V power bank | Powers the bot section |
+| 7 | ESP32 for maze control | Controls the zombie gate servo motors |
+| 8 | SG90 servo motors | Opens the zombie gates |
+| 9 | External 5V adapter | Powers the servo motors |
+| 10 | Breadboard | Used for circuit connections |
+| 11 | Jumper wires | Used for signal and power connections |
+| 12 | Laptop | Runs the zombie mini game |
+| 13 | Mobile phone | Controls the bot using ESP32 IP webpage |
+| 14 | Foam board | Used for maze base and maze borders |
+| 15 | Nylon rod stands | Used to support the maze structure |
+| 16 | L-shape steel clips | Used to attach maze borders |
+| 17 | Nuts and screws | Used for fixing clips and mechanical parts |
+| 18 | Electric glue gun | Used as an assembly tool |
 
-These components collectively enable sensing, communication, processing and alert generation.
-
-
+** 5. Information Collected by Various Sources
 
 Table 1: Information Collected by Various Sources
 
-| *Sl.No* | *Components Used*           | *Working Principle Identified*                                            | *Electronics* | *Mechanical* | *Links*                                                                                             |
-| 1     | Arduino Uno               | Microcontroller processes sensor data and controls system operations    | Yes         | No         | https://www.arduino.cc/en/Guide/ArduinoUno                                                        |
-| 2     | nRF24L01 RF Module        | Wireless communication between embedded devices using 2.4GHz RF signals | Yes         | No         | https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/ |
-| 3     | GPS Module NEO-6M         | Determines geographic location using satellite signals                  | Yes         | No         | https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino                       |
-| 4     | Ultrasonic Sensor HC-SR04 | Measures distance using ultrasonic sound waves                          | Yes         | No         | https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino        |
-| 5     | LCD Display 16×2          | Displays alerts and information to the driver                           | Yes         | No         | https://www.arduino.cc/en/Tutorial/LibraryExamples/HelloWorld                                     |
-| 6     | Buzzer Module             | Generates audible alerts when danger is detected                        | Yes         | No         | https://create.arduino.cc/projecthub/search?q=buzzer                                              |
+| Sl.No | Components Used | Working Principle Identified | Electronics | Mechanical | Reference Area |
+|-
+| 1 | ESP32 | Creates Wi-Fi network and IP webpage for control | Yes | No | ESP32 Wi-Fi and web server documentation |
+| 2 | L298N motor driver | Controls direction of BO motors using ESP32 signals | Yes | No | Motor driver tutorials |
+| 3 | BO motors | Provide movement to the 2WD bot | Yes | Yes | DIY robot car projects |
+| 4 | Ultrasonic sensor | Measures distance by sending and receiving ultrasonic waves | Yes | No | Ultrasonic sensor tutorials |
+| 5 | SG90 servo motor | Rotates to open zombie gate | Yes | Yes | Servo motor references |
+| 6 | Laptop mini game | Sends signal to ESP32 when user wins the game | Yes | No | HTML, CSS and JavaScript game examples |
+| 7 | Mobile phone | Sends movement commands to bot ESP32 through webpage | Yes | No | ESP32 mobile control projects |
+| 8 | Foam board maze | Provides maze path and structure for the bot | No | Yes | Model-making and project design |
+| 9 | L-shape clips, nuts and screws | Fix maze borders to the base | No | Yes | Mechanical assembly methods |
 
+** 6. Direct Solutions Available for the Need Statement
 
+*** Solution 1 - Fully Manual Robot
 
-** 5. Direct Solutions Available for the Need Statement
+The bot can be controlled using wired switches. This is simple, but it does not show proper M2M communication.
 
-The following direct solutions can be used to address the need statement.
+*** Solution 2 - Bluetooth Controlled Robot
 
-*Solution 1 – DSRC Communication*
-Vehicles exchange real-time safety messages using dedicated short range communication.
+The bot can be controlled using Bluetooth. This is affordable, but the webpage interface is less professional compared to ESP32 Wi-Fi control.
 
-*Solution 2 – Cellular V2X Systems*
-Vehicles communicate through cellular networks to share traffic and safety information.
+*** Solution 3 - ESP32 Webpage Controlled Robot
 
-*Solution 3 – RF Based Communication Systems*
-Low-cost RF modules can transmit safety signals between nearby vehicles.
+The ESP32 creates a Wi-Fi network and IP address webpage. The mobile phone connects to the ESP32 and controls the bot through browser buttons.
 
-*Solution 4 – Sensor Based Collision Avoidance Systems*
-Sensors detect nearby vehicles and provide warning alerts to drivers.
+This solution is selected for our project because it clearly demonstrates wireless control and M2M communication.
 
+*** Solution 4 - Fully Automatic Line Follower Bot
 
+The bot can automatically follow a black line using IR sensors. This is good for automation, but it gives less user control during demonstration.
 
-** 6. Observations from Local Market and Surroundings
+*** Solution 5 - Game-Based Servo Gate Control
 
-| *Sl.No* | *Observation*                        | *Description*                                    |
-| 1     | Parking sensor systems             | Ultrasonic sensors detect nearby obstacles     |
-| 2     | GPS navigation systems             | Provide real-time vehicle location information |
-| 3     | Smart vehicle dashboards           | Display driving information and alerts         |
-| 4     | Wireless IoT communication modules | Used in modern embedded communication systems  |
-| 5     | Emergency vehicle siren alerts     | Warn nearby drivers about ambulances           |
+The user plays a game on the laptop. If the user wins, the laptop sends a signal to the maze ESP32. The ESP32 then rotates the servo motor and opens the zombie gate.
 
-These observations helped in understanding how safety systems are integrated into modern vehicles.
+This solution is selected because it makes the project interactive and attractive.
 
+** 7. Observations from Local Market and Surroundings
 
+| Sl.No | Observation | Description |
+|-
+| 1 | Remote control toy cars | Show how small cars can be controlled wirelessly |
+| 2 | Parking sensor systems | Use ultrasonic sensors to detect nearby obstacles |
+| 3 | Automatic gates | Use motors or servos to open and close barriers |
+| 4 | Web-controlled IoT devices | Use mobile or laptop browsers to control devices |
+| 5 | Game-based exhibition projects | Attract more audience because users can interact |
+| 6 | Lightweight model structures | Foam board and small supports are easy to build and modify |
+| 7 | Student robotics kits | 2WD car kits are commonly used for low-cost robot projects |
 
-** 7. Cost Estimation for Existing Solutions
+These observations helped us understand how robotics, wireless control and interactive systems can be combined in one project.
 
-| *Component*                 | *Estimated Cost (INR)* |
-| Arduino Uno               | 600                  |
-| nRF24L01 RF Module        | 350                  |
-| GPS Module NEO-6M         | 700                  |
-| Ultrasonic Sensor HC-SR04 | 120                  |
-| LCD Display               | 200                  |
-| Buzzer                    | 80                   |
-| Miscellaneous Components  | 600                  |
+** 8. Cost Estimation for Proposed Solution
 
-Estimated Total Cost : *2650 – 3000 INR*
+| Sl.No | Component | Estimated Cost (INR) |
+|-
+| 1 | 2WD car kit with BO motors | 400 |
+| 2 | ESP32 for bot control | 450 |
+| 3 | ESP32 for maze control | 450 |
+| 4 | L298N motor driver | 150 |
+| 5 | Ultrasonic sensor | 100 |
+| 6 | SG90 servo motors - 3 pieces | 300 |
+| 7 | Breadboard and jumper wires | 200 |
+| 8 | 12V power bank | 700 |
+| 9 | External 5V adapter | 250 |
+| 10 | Foam board for maze | 300 |
+| 11 | Nylon rods, clips, nuts and screws | 250 |
+| 12 | Miscellaneous materials | 300 |
+| Total estimated cost |  | 3850 INR |
 
+The estimated cost of the project is approximately:
 
-References (IEEE Style)
+3850 INR
 
-[1] Arduino, “Arduino Uno Guide.” https://www.arduino.cc/en/Guide/ArduinoUno
+The cost may vary depending on component quality and local availability.
 
-[2] Dejan Nedelkovski, “Arduino Wireless Communication using nRF24L01.” https://howtomechatronics.com/tutorials/arduino/arduino-wireless-communication-nrf24l01-tutorial/
+** 9. Final Selected Solution
 
-[3] ElectronicWings, “GPS Module Interfacing with Arduino.” https://www.electronicwings.com/arduino/gps-module-interfacing-with-arduino
+The final selected solution is an ESP32-based Zombie Maze Bot with mobile webpage control and laptop game-based zombie gate opening.
 
-[4] ElectronicWings, “Ultrasonic Sensor HC-SR04 Interfacing with Arduino.” https://www.electronicwings.com/arduino/ultrasonic-sensor-hc-sr04-interfacing-with-arduino
+The bot uses a 2WD car kit, BO motors, L298N motor driver, ESP32, ultrasonic sensor and 12V power bank. The mobile phone connects to the ESP32 IP webpage and controls the bot movement.
 
-[5] Arduino LCD Tutorial. https://www.arduino.cc/en/Tutorial/LibraryExamples/HelloWorld
+The maze uses another ESP32, three SG90 servo motors, breadboard, jumper wires and external 5V adapter. The laptop runs the zombie mini game. When the user wins the game, the laptop sends a signal to the maze ESP32, and the ESP32 rotates the servo motor to open the zombie gate.
 
-[6] Arduino Project Hub. https://create.arduino.cc/projecthub
+** 10. References
 
-[7] Arduino Forum. https://forum.arduino.cc
+[1] Espressif Systems, ESP32 Wi-Fi Access Point and Web Server Documentation.
 
-[8] Adafruit Community Forum. https://forums.adafruit.com
+[2] Arduino Project Hub, L298N Motor Driver with Arduino.
 
+[3] Arduino Project Hub, HC-SR04 Ultrasonic Sensor Tutorial.
 
+[4] TowerPro, SG90 Micro Servo Motor Datasheet.
 
+[5] Arduino and ESP32 robotics tutorials for mobile-controlled robot cars.
+
+[6] HTML, CSS and JavaScript tutorials for browser-based mini game development.
+
+[7] DIY robotics and embedded system project references.
