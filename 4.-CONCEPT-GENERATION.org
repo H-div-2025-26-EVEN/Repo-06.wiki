@@ -1,7 +1,7 @@
 ** 4.1 ESTABLISHING FUNCTIONS
 Table 1: List of all identified functions
 
-|*SL NO*. |*FUNCTIONS*|
+|SL NO |FUNCTIONS|
 |1 | Sense nearby vehicle|
 |2|Measure distance between vehicles|
 |3|Detect driver lane change request|
