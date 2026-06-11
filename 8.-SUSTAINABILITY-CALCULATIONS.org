@@ -10,8 +10,6 @@
 | Nut and screw | 24 | 0.030 | 0.003 | - | - | 0.000034032 | 240 | 0.008168 | 66.6% | Stainless steel |
 | Total |  |  |  |  |  |  |  | 1.543002 | 38% |  |
 
-** Updated Nylon Rod Calculation
-
 Diameter = 2.5 cm = 0.025 m
 
 Radius = 0.025 / 2 = 0.0125 m
@@ -31,8 +29,6 @@ Total Embodied Energy = Volume x Unit Embodied Energy
 Total Embodied Energy = 0.00019625 x 200
 
 Total Embodied Energy = 0.039250 MJ
-
-** Updated Total Embodied Energy
 
 Total Embodied Energy = 1.543002 MJ
 
