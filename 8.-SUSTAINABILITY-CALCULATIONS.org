@@ -1,5 +1,3 @@
-* 8. Sustainability Calculations
-
 ** Calculations
 
 | Consumables | Quantity | Length (m) | Width (m) | Thickness (m) | Weight (kg) | Volume (m^3) | Unit Embodied Energy (MJ/m^3) | Total Embodied Energy (MJ) | Reduction if alternate material is used | Alternate Material |
