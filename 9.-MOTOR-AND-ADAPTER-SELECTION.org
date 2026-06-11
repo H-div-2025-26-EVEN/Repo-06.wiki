@@ -129,11 +129,15 @@ The bot uses two BO motors for movement. These BO motors are connected to the L2
 
 Reason for selection:
 
-* BO motors are suitable for small 2WD robot cars.
-* They are lightweight and affordable.
-* They provide enough torque for moving the bot inside the maze.
-* They are easy to control using the L298N motor driver.
-* They are commonly used in student robotics projects.
+~ BO motors are suitable for small 2WD robot cars.
+
+~ They are lightweight and affordable.
+
+~ They provide enough torque for moving the bot inside the maze.
+
+~ They are easy to control using the L298N motor driver.
+
+~ They are commonly used in student robotics projects.
 
 Therefore, the selected BO motors are suitable for the Zombie Maze Bot.
 
@@ -217,11 +221,15 @@ Therefore, the SG90 servo motor is suitable for opening the zombie gates.
 
 Reason for selection:
 
-* Small size
-* Low cost
-* Easy to control using ESP32
-* Enough torque for lightweight zombie gates
-* Works with 5V external adapter
+- Small size
+
+- Low cost
+
+- Easy to control using ESP32
+
+- Enough torque for lightweight zombie gates
+
+- Works with 5V external adapter
 
 ** 9.2 Adapter Calculations
 
@@ -229,11 +237,15 @@ Reason for selection:
 
 The bot uses:
 
-* ESP32
-* L298N motor driver
-* 2 BO motors
-* Ultrasonic sensor
-* Connecting wires
+~ ESP32
+
+~ L298N motor driver
+
+~ 2 BO motors
+
+~ Ultrasonic sensor
+
+~ Connecting wires
 
 The bot is powered using a 12V power bank.
 
@@ -268,10 +280,13 @@ Selected supply:
 
 Reason:
 
-* It can power the L298N motor driver.
-* It can run two BO motors.
-* It provides enough current for the bot.
-* It is portable and suitable for demonstration.
+- It can power the L298N motor driver.
+
+- It can run two BO motors.
+
+- It provides enough current for the bot.
+
+- It is portable and suitable for demonstration.
 
 Important note:
 
@@ -279,9 +294,11 @@ The 12V supply should be connected to the L298N motor driver VIN or +12V termina
 
 ESP32 should not be directly connected to raw 12V. ESP32 should be powered using:
 
-* USB output of the power bank
-* 5V regulated output
-* Buck converter output
+> USB output of the power bank
+
+> 5V regulated output
+
+> Buck converter output
 
 *** Servo Motor Adapter Calculation
 
@@ -325,10 +342,13 @@ Recommended adapter:
 
 Reason:
 
-* Servo motors need more current.
-* ESP32 cannot directly power servo motors.
-* External adapter prevents ESP32 reset problems.
-* Servo movement becomes smoother and stable.
+> Servo motors need more current.
+
+> ESP32 cannot directly power servo motors.
+
+> External adapter prevents ESP32 reset problems.
+
+> Servo movement becomes smoother and stable.
 
 Important note:
 
