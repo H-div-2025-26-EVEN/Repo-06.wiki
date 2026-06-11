@@ -82,7 +82,7 @@ The electronic components and tools used are:
 * 2WD car kit
 * ESP32 for bot control
 * ESP32 for maze and servo control
-* Motor driver
+* L298N Motor Driver
 * 12V power bank
 * Ultrasonic sensor
 * 3 small servo motors
