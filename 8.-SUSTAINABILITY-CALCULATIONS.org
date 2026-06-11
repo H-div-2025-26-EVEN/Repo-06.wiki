@@ -1,0 +1,125 @@
+* 8. Sustainability Calculations
+
+** Calculations
+
+| Consumables | Quantity | Length (m) | Width (m) | Thickness (m) | Weight (kg) | Volume (m^3) | Unit Embodied Energy (MJ/m^3) | Total Embodied Energy (MJ) | Reduction if alternate material is used | Alternate Material |
+|-
+| Acrylic sheet for maze base | 1 | 1.8288 | 1.8288 | 0.005 | 1.0 | 0.016753 | 117 | 1.960101 | 36% | Recycled plastic |
+| Acrylic sheet for maze borders, zombie gates and zombie models | 1 set | 1.200 | 0.150 | 0.003 | - | 0.000540 | 117 | 0.063180 | 36% | Recycled plastic / foam board |
+| Nylon rod stands | 4 | 0.150 | 0.016 | - | - | 0.00012064 | 200 | 0.024128 | 25% | Aluminum |
+| L-shape steel clips | 8 | 0.030 | 0.030 | 0.002 | - | 0.0000144 | 240 | 0.003456 | 66.6% | Stainless steel / recycled steel |
+| Nut and screw | 30 | 0.030 | 0.003 | - | 0.334 | 4.254 x 10^-5 | 240 | 0.012816 | 66.6% | Stainless steel |
+| Glue stick | 2 | 0.100 | 0.011 | - | - | 0.000019 | 100 | 0.001900 | 30% | Bio-based adhesive |
+| Total |  |  |  |  |  |  |  | 2.065581 | 36% |  |
+
+** Formula Used
+
+Total Embodied Energy = Volume x Unit Embodied Energy
+
+Example:
+
+For acrylic sheet maze base,
+
+Volume = Length x Width x Thickness
+
+Volume = 1.8288 x 1.8288 x 0.005
+
+Volume = 0.016753 m^3
+
+Total Embodied Energy = 0.016753 x 117
+
+Total Embodied Energy = 1.960101 MJ
+
+** Justification for the Material Used
+
+*** Acrylic Sheet
+
+Acrylic sheet is used as the main material for the maze base, maze borders, zombie gates and zombie models in our Zombie Maze Bot project. Acrylic was selected because it is strong, lightweight, easy to cut, easy to drill and gives a clean appearance to the final model.
+
+In our project, the maze base is made using an acrylic sheet. The borders of the maze are also made using acrylic strips. These borders are attached to the maze base using L-shape steel clips, nuts and screws. The zombie gates are also made using acrylic sheet and are connected to small servo motors.
+
+Acrylic is suitable for this project because the bot moves inside the maze and the structure should remain stable. Acrylic gives better strength than cardboard and gives a professional look during demonstration. Since acrylic is lightweight, it also reduces the overall weight of the maze model.
+
+Acrylic sheet has lower embodied energy compared to heavy materials such as glass or metal. It is also reusable and recyclable. On using recycled plastic as an alternate material, the embodied energy can be reduced by approximately 36%.
+
+*** Nylon Rod
+
+Nylon rods are used as stands for supporting the maze structure. These rods are fixed using a glue gun. Nylon rod is selected because it is lightweight, durable, affordable and easy to cut.
+
+In our Zombie Maze Bot, nylon rod stands help to support the acrylic maze structure and maintain proper height and stability. Since the maze contains servo-controlled zombie gates, the base should remain stable when the servo motors rotate.
+
+Nylon rods are useful for student projects because they are easy to handle and do not add much weight to the model. Aluminum can be used as an alternate material. By using aluminum, the embodied energy can be reduced by about 25%.
+
+*** L-shape Steel Clips
+
+L-shape steel clips are used to attach the acrylic maze borders to the acrylic base sheet. These clips provide mechanical strength and keep the maze walls fixed in position.
+
+In our project, the bot moves inside the maze and may touch the side borders during movement. Therefore, the borders should be strongly attached to the base. L-shape clips are better than only using glue because they provide stronger mechanical support.
+
+These clips also allow easy assembly and adjustment. If any maze wall position needs to be changed, the nuts and screws can be removed and fixed again. Stainless steel or recycled steel can be used as an alternate material. This can reduce embodied energy by around 66.6%.
+
+*** Nuts and Screws
+
+Nuts and screws are used for fixing L-shape clips, acrylic borders, servo motor holders and other mechanical parts. They provide a strong and removable joint.
+
+In our project, nuts and screws are important because the zombie gates should remain stable while the servo motors are moving. They also help in keeping the maze borders fixed properly. During testing, some parts may need to be adjusted, so nuts and screws make the design flexible.
+
+Stainless steel can be used as an alternate material. It provides better strength, corrosion resistance and can reduce embodied energy by around 66.6%.
+
+*** Glue Stick
+
+Glue stick is used with the glue gun to fix nylon rod stands and small support parts of the maze. Glue gun fixing is simple, fast and affordable.
+
+In our project, glue is mainly used where heavy mechanical load is not present. It helps in quickly fixing stands and support parts. It also reduces the need for extra screws in lightweight areas.
+
+A bio-based adhesive can be used as an alternate material. This can reduce the environmental impact and can reduce embodied energy by approximately 30%.
+
+** Electronic and Control Components Used
+
+The project also uses electronic components for control and automation. These components are reusable and are not included in the above embodied energy table because their embodied energy calculation requires separate electronic life-cycle data.
+
+The electronic components used are:
+
+* 2WD car kit
+* ESP32 for bot control
+* ESP32 for maze and servo control
+* Motor driver
+* 12V power bank
+* Ultrasonic sensor
+* 3 small servo motors
+* Breadboard
+* Jumper wires
+* Connecting wires
+* Laptop
+* Mobile phone
+* External 5V adapter
+
+** Working Related to Sustainability
+
+Our Zombie Maze Bot uses a 2WD car kit for the bot. The bot contains an ESP32, motor driver, motors, ultrasonic sensor, connecting wires and a 12V power bank. The power bank is used to power both the ESP32 and motor driver of the bot.
+
+The bot is controlled using a mobile phone. The ESP32 creates an IP address, and the user opens this IP address on the mobile browser. A webpage appears with control buttons, and the user can control the bot movement.
+
+The maze section has another ESP32, breadboard, jumper wires and three small servo motors. The maze ESP32 is powered by the laptop, and the servo motors are powered using an external 5V adapter. The servo motors are used to open the zombie gates.
+
+The zombie gate opens only when the user wins the game played on the laptop. The laptop sends a signal to the maze ESP32, and the ESP32 rotates the servo motor. Then the acrylic zombie gate opens and the bot continues moving through the maze.
+
+** Environmental Benefit
+
+By using alternate materials such as recycled plastic, aluminum, stainless steel, recycled steel and bio-based adhesive, the total embodied energy can be reduced.
+
+The total embodied energy of the selected structural materials is:
+
+2.065581 MJ
+
+On using alternate materials, the embodied energy can be reduced by approximately 36%.
+
+This shows that proper material selection plays an important role in reducing the environmental impact of the Zombie Maze Bot project.
+
+** Conclusion
+
+The Zombie Maze Bot project uses acrylic sheet, nylon rods, L-shape steel clips, nuts, screws and glue for the mechanical structure. These materials are lightweight, strong, affordable and easy to assemble.
+
+The project uses a 2WD car kit, ESP32, motor driver, ultrasonic sensor and 12V power bank for bot movement. The bot is controlled through a mobile phone using the ESP32 IP address webpage. The maze uses another ESP32, three servo motors and a laptop-based game system for opening the zombie gates.
+
+This project combines robotics, M2M communication, web-based control, game interaction, servo automation and mechanical design. By using suitable alternate materials, the embodied energy of the project can be reduced by around 36%.
