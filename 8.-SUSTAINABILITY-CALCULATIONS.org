@@ -85,7 +85,7 @@ The electronic components and tools used are:
 * L298N Motor Driver
 * 12V power bank
 * Ultrasonic sensor
-* 3 small servo motors
+* 3 SG90 Servo Motor
 * Breadboard
 * Jumper wires
 * Connecting wires
