@@ -1,8 +1,8 @@
    *Team information*                                           
      
-
-|1.|Nafishabanu|845|01FE25BCI027|
-|2.|Amogh|854|01FE25BCI037|
-|3.|Rehan|847|01FE25BCI030|
-|4.|Bhimanagouda|820|01FE25BCI020|
-|5.|Akanksh|841|01FE25BCI082|      
+|SL NO.|Name|Roll No|USN|
+|1.|Bhimanagouda|820|01FE25BCI020|
+|2.|Akanksh|841|01FE25BCI082|
+|3.|Nafishabanu|845|01FE25BCI027|
+|4.|Rehan|847|01FE25BCI030|
+|5.|Amogh|854|01FE25BCI037|      
