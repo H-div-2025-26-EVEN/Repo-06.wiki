@@ -5,29 +5,37 @@
 |-
 | Foam board for maze base | 2 | 0.600 | 0.600 | 0.010 | - | 0.007200 | 180 | 1.296000 | 37.5% | Corkboard |
 | Foam board for maze border | 1 | 0.600 | 0.600 | 0.003 | - | 0.001080 | 180 | 0.194400 | 37.5% | Corkboard |
-| Nylon rod stands | 8 | 0.050 | 0.016 | - | - | 0.00008042 | 200 | 0.016084 | 25% | Aluminum |
+| Nylon rod stands | 8 | 0.050 | 0.025 | - | - | 0.00019625 | 200 | 0.039250 | 25% | Aluminum |
 | L-shape steel clips | 12 | 0.030 | 0.030 | 0.002 | - | 0.0000216 | 240 | 0.005184 | 66.6% | Stainless steel / recycled steel |
 | Nut and screw | 24 | 0.030 | 0.003 | - | - | 0.000034032 | 240 | 0.008168 | 66.6% | Stainless steel |
-| Total |  |  |  |  |  |  |  | 1.519836 | 38% |  |
+| Total |  |  |  |  |  |  |  | 1.543002 | 38% |  |
 
+** Updated Nylon Rod Calculation
 
-** Formula Used
+Diameter = 2.5 cm = 0.025 m
+
+Radius = 0.025 / 2 = 0.0125 m
+
+Length of one nylon rod = 5 cm = 0.050 m
+
+Quantity = 8
+
+Volume of nylon rods = Quantity x π x r² x length
+
+Volume = 8 x 3.14 x (0.0125)² x 0.050
+
+Volume = 0.00019625 m^3
 
 Total Embodied Energy = Volume x Unit Embodied Energy
 
-Example:
+Total Embodied Energy = 0.00019625 x 200
 
-For foam board maze base,
+Total Embodied Energy = 0.039250 MJ
 
-Volume = Quantity x Length x Width x Thickness
+** Updated Total Embodied Energy
 
-Volume = 2 x 0.600 x 0.600 x 0.010
+Total Embodied Energy = 1.543002 MJ
 
-Volume = 0.007200 m^3
-
-Total Embodied Energy = 0.007200 x 180
-
-Total Embodied Energy = 1.296000 MJ
 
 ** Justification for the Material Used
 
