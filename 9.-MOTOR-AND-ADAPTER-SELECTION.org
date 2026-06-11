@@ -1,6 +1,6 @@
-* 7. Motor and Adapter Selection
 
-** 7.1 Motor Sizing Calculations
+
+** 9.1 Motor Sizing Calculations
 
 *** Bot Motor Calculations
 
@@ -223,7 +223,7 @@ Reason for selection:
 * Enough torque for lightweight zombie gates
 * Works with 5V external adapter
 
-** 7.2 Adapter Calculations
+** 9.2 Adapter Calculations
 
 *** Bot Power Supply Calculation
 
@@ -334,7 +334,7 @@ Important note:
 
 The GND of the servo adapter and the GND of ESP32 must be connected together.
 
-** 7.3 Final Motor and Power Selection
+** 9.3 Final Motor and Power Selection
 
 | Part | Selected Component |
 |-
@@ -348,7 +348,7 @@ The GND of the servo adapter and the GND of ESP32 must be connected together.
 | Servo power supply | External 5V 2A adapter |
 | Recommended servo adapter | External 5V 3A adapter |
 
-** 7.4 Conclusion
+** 9.4 Conclusion
 
 For the Zombie Maze Bot, BO motors are selected for bot movement because they are suitable for a 2WD car kit. The torque calculation shows that each motor requires approximately 0.805 kg-cm torque after applying a factor of safety.
 
